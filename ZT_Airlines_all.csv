@@ -1,0 +1,1001 @@
+ID,Airport,PassengerClass,Fellow_Adult,FlightFrequence,Newspaper,OnBoardEntertainmentSystem,Periodicity,PlannedTourLength,Profession,Reason,ResidenceCountry,Audio,Food,Fellow_Children,Sex,Drink,Sport,Baggage_Count,Baggage_CarryOn,Ticket,Age
+1,CGN,first,1,more often,berliner,documentaries,regularly,transit,other,business,czech republic,disco,other,1,female,beer,other,2,1,electronic,55
+2,ARN,economy,0,1-3x per year,berliner,sports,regularly,transit,businessman,family,slovakia,disco,other,0,male,wine,tennis,1,1,electronic,72
+3,HEL,economy,3,1-3x per year,other,music,moreInYear,fewDays,jobless,tourism,italy,metal,soup,more,male,other,other,1,1,electronic,64
+4,ARN,business,0,more often,berliner,music,once,fewDays,student,family,sweden,classical,soup,0,female,tea,tennis,2,1,paper,47
+5,CGN,economy,1,1-3x per year,broadsheet,music,once,fewDays,jobless,family,czech republic,pop,fruit,more,male,wine,football,2,1,electronic,46
+6,VAA,business,1,4-8x per year,berliner,sports,once,fewDays,student,study,czech republic,other,dessert,0,male,wine,golf,2,0,other,23
+7,FRA,first,0,4-8x per year,tabloid,music,once,fewDays,employee,study,germany,metal,other,1,female,other,football,1,0,paper,19
+8,CGN,economy,4,1-3x per year,other,documentaries,moreInYear,fewDays,jobless,study,czech republic,classical,fruit,4,male,other,hockey,2,1,paper,30
+9,HEL,economy,more,4-8x per year,broadsheet,sports,once,fewDays,businessman,family,italy,pop,other,3,female,spirit,football,2,0,electronic,30
+10,ARN,economy,more,1-3x per year,tabloid,documentaries,moreInYear,week,jobless,other,france,rock,fruit,2,male,soda,tennis,1,0,electronic,24
+11,KSC,business,2,4-8x per year,tabloid,TV series,moreInYear,transit,student,family,slovakia,metal,fruit,4,male,soda,tennis,1,1,paper,20
+12,FRA,business,4,1-3x per year,tabloid,TV series,moreInYear,2weeks,pensioner,family,germany,classical,dessert,3,male,coffee,hockey,2,0,electronic,34
+13,FRA,economy,0,1-3x per year,tabloid,movies,once,2weeks,jobless,tourism,germany,jazz,dessert,3,male,beer,hockey,1,1,via travel agency,63
+14,ARN,first,1,1-3x per year,berliner,TV series,once,transit,employee,family,poland,disco,dessert,3,female,other,hockey,1,0,via travel agency,37
+15,VAA,business,2,1-3x per year,berliner,sports,moreInYear,week,businessman,other,finland,disco,dessert,0,female,other,other,1,1,via travel agency,33
+16,BRS,economy,3,more often,berliner,music,moreInYear,fewDays,jobless,tourism,uk,disco,other,2,female,beer,hockey,0,1,paper,28
+17,ARN,business,more,1-3x per year,berliner,TV series,moreInYear,transit,student,tourism,sweden,disco,dessert,more,male,coffee,hockey,2,0,via travel agency,39
+18,VAA,economy,4,more often,other,games,moreInYear,more,student,tourism,czech republic,disco,fruit,0,male,other,tennis,2,1,other,39
+19,LHR,business,4,1-3x per year,tabloid,games,once,week,businessman,tourism,other,disco,fruit,3,female,beer,basketball,0,0,electronic,39
+20,CGN,economy,3,more often,other,TV series,once,week,pensioner,tourism,czech republic,rock,other,1,male,water,basketball,1,0,electronic,39
+21,FRA,economy,3,more often,berliner,documentaries,once,week,businessman,tourism,germany,metal,sandwich,2,male,beer,other,2,0,electronic,26
+22,VIE,business,4,more often,berliner,documentaries,moreInYear,week,businessman,tourism,austria,classical,dessert,0,male,wine,hockey,0,1,via travel agency,63
+23,ARN,economy,0,4-8x per year,berliner,movies,moreInYear,week,other,study,sweden,other,dessert,0,male,wine,hockey,0,0,via travel agency,20
+24,ARN,first,0,more often,tabloid,TV series,regularly,week,employee,business,sweden,jazz,dessert,0,male,other,basketball,1,1,via travel agency,20
+25,KSC,economy,0,more often,broadsheet,TV series,regularly,week,other,business,slovakia,jazz,dessert,0,female,water,hockey,0,1,via travel agency,20
+26,LCY,business,0,1-3x per year,berliner,sports,moreInYear,week,employee,other,poland,rock,dessert,0,female,spirit,basketball,0,1,electronic,44
+27,ARN,business,4,1-3x per year,broadsheet,sports,once,2weeks,employee,study,slovakia,classical,dessert,0,male,other,golf,0,0,electronic,49
+28,ARN,first,4,1-3x per year,broadsheet,documentaries,once,fewDays,employee,study,france,pop,dessert,0,female,other,tennis,3,0,other,72
+29,ARN,business,0,4-8x per year,tabloid,documentaries,regularly,more,pensioner,other,france,jazz,soup,0,female,other,other,2,1,paper,37
+30,ARN,first,4,more often,tabloid,games,moreInYear,week,pensioner,family,france,jazz,soup,1,female,soda,basketball,1,1,paper,60
+31,BTS,business,more,more often,berliner,sports,once,fewDays,businessman,business,czech republic,jazz,soup,1,male,water,other,2,0,via travel agency,48
+32,BFG,economy,3,1-3x per year,tabloid,TV series,moreInYear,more,pensioner,family,czech republic,jazz,soup,4,male,beer,football,2,0,other,32
+33,LHR,economy,more,4-8x per year,tabloid,sports,moreInYear,more,employee,family,other,jazz,soup,4,female,coffee,football,1,1,electronic,69
+34,ARN,economy,0,1-3x per year,broadsheet,sports,once,more,employee,family,sweden,jazz,fruit,more,female,other,basketball,1,1,other,65
+35,LHR,business,4,more often,tabloid,movies,once,more,pensioner,business,other,jazz,fruit,3,male,soda,basketball,0,0,via travel agency,65
+36,VAA,economy,0,1-3x per year,other,sports,moreInYear,more,businessman,business,czech republic,jazz,fruit,1,male,tea,golf,1,0,other,29
+37,VAA,economy,more,more often,berliner,movies,regularly,more,employee,business,finland,jazz,vegetarian,2,male,soda,basketball,2,1,via travel agency,29
+38,VAA,business,0,1-3x per year,other,sports,moreInYear,more,student,business,czech republic,jazz,dessert,2,male,coffee,hockey,1,0,other,29
+39,VAA,first,more,4-8x per year,berliner,documentaries,once,more,pensioner,business,finland,disco,vegetarian,more,male,water,tennis,1,0,paper,28
+40,BRS,first,3,4-8x per year,berliner,documentaries,once,more,employee,business,uk,other,fruit,4,male,coffee,other,2,1,other,28
+41,LCY,first,more,1-3x per year,broadsheet,movies,moreInYear,transit,student,study,poland,jazz,vegetarian,more,female,tea,tennis,2,1,electronic,28
+42,BFG,economy,4,more often,berliner,music,moreInYear,2weeks,businessman,business,czech republic,disco,dessert,4,female,beer,golf,1,1,electronic,43
+43,CGN,first,3,4-8x per year,tabloid,documentaries,once,fewDays,other,study,czech republic,jazz,other,more,male,soda,hockey,1,0,electronic,20
+44,ARN,first,3,4-8x per year,berliner,movies,moreInYear,2weeks,other,business,france,classical,soup,2,female,beer,football,1,0,via travel agency,75
+45,BFG,business,3,1-3x per year,other,movies,regularly,week,other,tourism,czech republic,metal,other,1,male,beer,golf,2,0,via travel agency,61
+46,ARN,economy,3,4-8x per year,tabloid,TV series,moreInYear,2weeks,businessman,study,slovakia,rock,dessert,0,male,spirit,hockey,2,1,via travel agency,31
+47,BTS,economy,3,4-8x per year,broadsheet,sports,regularly,week,other,study,czech republic,rock,other,1,male,other,tennis,1,0,other,27
+48,LCY,business,3,1-3x per year,tabloid,games,regularly,week,pensioner,study,poland,classical,soup,4,male,water,basketball,1,0,electronic,75
+49,CGN,economy,3,4-8x per year,berliner,music,once,fewDays,student,study,czech republic,other,sandwich,4,male,beer,other,0,1,via travel agency,68
+50,BFG,economy,3,more often,broadsheet,sports,moreInYear,more,businessman,study,czech republic,metal,other,more,male,beer,hockey,0,1,electronic,18
+51,ARN,economy,3,4-8x per year,other,TV series,regularly,transit,pensioner,study,sweden,classical,soup,0,male,spirit,hockey,0,1,electronic,47
+52,LCY,economy,3,1-3x per year,tabloid,movies,regularly,fewDays,businessman,study,poland,jazz,dessert,more,male,beer,golf,0,1,electronic,47
+53,LHR,first,2,4-8x per year,berliner,games,moreInYear,2weeks,employee,study,other,jazz,other,3,male,coffee,golf,1,1,electronic,47
+54,FRA,business,more,1-3x per year,other,music,regularly,fewDays,businessman,business,germany,jazz,dessert,4,male,other,tennis,2,0,electronic,47
+55,HEL,economy,1,1-3x per year,other,movies,regularly,transit,businessman,other,italy,jazz,other,1,male,beer,other,2,1,electronic,47
+56,VAA,first,2,more often,broadsheet,sports,regularly,week,other,business,czech republic,jazz,soup,2,male,soda,other,1,1,via travel agency,47
+57,BFG,first,more,4-8x per year,other,music,moreInYear,fewDays,student,business,czech republic,classical,soup,more,male,soda,golf,1,0,via travel agency,47
+58,KSC,economy,more,1-3x per year,berliner,games,moreInYear,week,employee,study,slovakia,other,soup,4,female,other,golf,1,1,via travel agency,75
+59,FRA,business,3,1-3x per year,tabloid,games,regularly,2weeks,student,family,germany,pop,other,1,female,soda,other,2,0,via travel agency,75
+60,ARN,economy,2,more often,broadsheet,sports,moreInYear,more,pensioner,other,slovakia,metal,other,more,female,tea,tennis,2,0,via travel agency,75
+61,VAA,first,more,4-8x per year,berliner,sports,once,fewDays,businessman,family,finland,pop,fruit,0,female,coffee,other,1,0,electronic,75
+62,KSC,business,0,4-8x per year,tabloid,games,once,transit,other,tourism,slovakia,jazz,fruit,0,male,spirit,other,1,0,paper,36
+63,FRA,economy,4,1-3x per year,tabloid,music,moreInYear,transit,student,tourism,germany,metal,other,0,female,beer,golf,2,1,electronic,22
+64,VIE,economy,4,4-8x per year,other,movies,moreInYear,fewDays,jobless,family,other,pop,fruit,0,male,soda,tennis,1,0,via travel agency,35
+65,VAA,first,4,1-3x per year,broadsheet,sports,once,fewDays,student,other,other,metal,other,0,female,water,basketball,1,1,electronic,37
+66,HEL,first,2,more often,berliner,sports,regularly,2weeks,pensioner,business,other,other,other,0,female,beer,tennis,2,0,via travel agency,41
+67,BFG,economy,1,1-3x per year,tabloid,games,regularly,2weeks,jobless,business,other,classical,other,more,male,beer,basketball,1,0,other,41
+68,VIE,economy,4,more often,other,games,once,2weeks,pensioner,business,finland,other,other,4,male,tea,tennis,1,0,other,41
+69,HEL,first,more,more often,berliner,movies,moreInYear,2weeks,pensioner,business,france,other,other,4,male,other,basketball,2,0,via travel agency,41
+70,VAA,economy,2,1-3x per year,berliner,games,regularly,2weeks,employee,business,uk,jazz,other,1,male,coffee,tennis,0,0,via travel agency,41
+71,FRA,business,more,1-3x per year,broadsheet,TV series,once,2weeks,other,tourism,france,metal,other,4,male,water,other,1,0,electronic,41
+72,LHR,first,2,more often,broadsheet,games,regularly,2weeks,businessman,tourism,czech republic,metal,fruit,0,male,wine,other,1,1,electronic,41
+73,VIE,economy,0,1-3x per year,tabloid,documentaries,moreInYear,more,jobless,tourism,germany,metal,fruit,4,male,tea,basketball,1,1,electronic,45
+74,LHR,business,3,1-3x per year,broadsheet,music,moreInYear,fewDays,other,tourism,czech republic,classical,fruit,0,female,spirit,other,1,1,electronic,45
+75,LCY,business,3,4-8x per year,tabloid,music,regularly,2weeks,student,tourism,france,rock,fruit,4,female,tea,tennis,1,0,electronic,45
+76,BRS,economy,more,more often,broadsheet,movies,regularly,fewDays,employee,tourism,czech republic,pop,fruit,2,male,soda,football,1,1,other,45
+77,LHR,economy,3,1-3x per year,broadsheet,movies,once,week,pensioner,tourism,poland,jazz,dessert,0,male,spirit,other,2,1,via travel agency,45
+78,ARN,economy,3,more often,other,games,once,more,student,study,poland,disco,soup,more,male,tea,tennis,2,1,via travel agency,45
+79,VAA,first,0,1-3x per year,berliner,sports,regularly,fewDays,pensioner,study,poland,other,soup,1,male,spirit,football,0,0,electronic,20
+80,FRA,economy,4,4-8x per year,other,movies,regularly,fewDays,jobless,study,czech republic,disco,soup,3,female,water,other,1,0,electronic,20
+81,LCY,economy,0,1-3x per year,tabloid,movies,moreInYear,week,other,study,czech republic,disco,soup,0,female,tea,hockey,1,1,paper,20
+82,BFG,economy,more,4-8x per year,berliner,sports,moreInYear,fewDays,businessman,family,czech republic,disco,soup,0,female,beer,golf,1,1,other,69
+83,VAA,first,3,4-8x per year,other,music,regularly,more,employee,family,austria,disco,soup,0,male,spirit,hockey,1,0,other,69
+84,HEL,business,2,1-3x per year,other,sports,moreInYear,more,pensioner,family,other,disco,soup,0,male,coffee,football,2,1,via travel agency,69
+85,ARN,economy,3,4-8x per year,broadsheet,documentaries,regularly,more,student,other,poland,disco,fruit,0,male,beer,tennis,1,0,paper,69
+86,BRS,business,1,more often,broadsheet,sports,once,more,pensioner,tourism,czech republic,disco,soup,more,male,tea,basketball,1,0,paper,69
+87,BRS,first,1,1-3x per year,tabloid,games,regularly,more,student,study,czech republic,disco,fruit,2,female,coffee,hockey,3,1,electronic,69
+88,HEL,business,2,more often,other,sports,once,more,pensioner,other,germany,other,sandwich,0,male,coffee,basketball,0,1,electronic,69
+89,ARN,business,0,4-8x per year,broadsheet,TV series,regularly,more,student,family,slovakia,disco,sandwich,0,female,soda,football,1,1,paper,75
+90,BFG,business,4,4-8x per year,other,games,regularly,more,pensioner,other,slovakia,jazz,sandwich,more,male,beer,tennis,0,1,electronic,58
+91,ARN,economy,1,4-8x per year,other,games,once,more,jobless,family,slovakia,classical,sandwich,more,female,tea,golf,1,1,via travel agency,58
+92,BRS,economy,0,1-3x per year,tabloid,sports,moreInYear,more,jobless,study,slovakia,rock,sandwich,4,male,coffee,golf,0,1,via travel agency,58
+93,BTS,first,more,1-3x per year,other,TV series,regularly,week,student,other,slovakia,rock,sandwich,more,male,spirit,other,2,1,via travel agency,63
+94,BFG,business,2,1-3x per year,broadsheet,documentaries,moreInYear,fewDays,employee,family,slovakia,classical,sandwich,2,female,other,golf,1,0,via travel agency,63
+95,BFG,economy,3,4-8x per year,other,documentaries,moreInYear,transit,jobless,business,slovakia,disco,sandwich,3,male,beer,other,1,1,via travel agency,63
+96,LHR,business,4,1-3x per year,other,movies,moreInYear,fewDays,businessman,other,slovakia,metal,sandwich,3,female,tea,tennis,2,1,via travel agency,63
+97,KSC,business,0,more often,tabloid,music,moreInYear,more,pensioner,business,poland,metal,soup,more,male,water,basketball,0,0,electronic,63
+98,BTS,first,2,4-8x per year,broadsheet,TV series,regularly,week,other,tourism,italy,rock,soup,0,male,tea,golf,1,1,via travel agency,63
+99,VIE,first,3,more often,tabloid,games,moreInYear,2weeks,other,business,austria,metal,soup,0,female,tea,golf,1,0,via travel agency,47
+100,FRA,business,1,1-3x per year,broadsheet,TV series,regularly,fewDays,student,study,sweden,disco,soup,1,female,tea,tennis,3,0,via travel agency,22
+101,CGN,first,more,1-3x per year,tabloid,documentaries,regularly,more,employee,tourism,italy,classical,soup,4,female,beer,golf,1,1,electronic,64
+102,VIE,first,0,more often,tabloid,games,once,week,other,tourism,czech republic,other,soup,3,male,soda,basketball,0,0,electronic,71
+103,LHR,first,1,4-8x per year,berliner,games,once,fewDays,student,tourism,slovakia,disco,soup,2,female,beer,basketball,1,0,other,46
+104,VIE,economy,4,more often,berliner,movies,moreInYear,2weeks,jobless,tourism,czech republic,classical,other,4,male,spirit,golf,1,0,paper,60
+105,KSC,economy,4,4-8x per year,tabloid,sports,regularly,more,employee,tourism,austria,metal,other,3,male,other,golf,1,0,paper,64
+106,ARN,economy,1,more often,berliner,music,once,more,pensioner,study,other,disco,other,3,male,coffee,golf,0,1,other,28
+107,HEL,economy,0,more often,berliner,TV series,once,more,jobless,study,czech republic,jazz,other,3,male,soda,golf,1,1,other,57
+108,BFG,economy,4,1-3x per year,berliner,sports,regularly,2weeks,employee,business,austria,jazz,fruit,3,male,beer,golf,2,0,via travel agency,26
+109,FRA,economy,1,1-3x per year,berliner,sports,regularly,more,student,family,france,jazz,fruit,2,male,beer,golf,1,1,other,70
+110,FRA,economy,2,4-8x per year,broadsheet,sports,moreInYear,transit,businessman,tourism,czech republic,jazz,fruit,1,female,beer,golf,2,0,other,70
+111,ARN,economy,3,1-3x per year,other,documentaries,once,fewDays,student,family,austria,jazz,fruit,more,male,spirit,golf,0,0,electronic,43
+112,ARN,first,3,4-8x per year,berliner,movies,regularly,2weeks,other,tourism,czech republic,jazz,fruit,4,male,other,other,1,1,via travel agency,46
+113,VIE,economy,1,1-3x per year,other,music,regularly,fewDays,jobless,other,finland,classical,sandwich,0,male,other,basketball,1,0,electronic,73
+114,FRA,economy,0,4-8x per year,other,movies,regularly,fewDays,jobless,other,czech republic,other,soup,2,male,beer,other,1,1,paper,39
+115,ARN,economy,4,more often,broadsheet,music,once,fewDays,businessman,study,czech republic,jazz,other,3,male,beer,basketball,1,0,via travel agency,41
+116,ARN,economy,0,more often,broadsheet,movies,regularly,week,pensioner,business,uk,other,sandwich,2,male,water,hockey,1,0,via travel agency,36
+117,LHR,business,1,1-3x per year,broadsheet,TV series,moreInYear,week,student,business,slovakia,classical,sandwich,more,male,coffee,golf,1,0,via travel agency,23
+118,LHR,business,4,4-8x per year,berliner,documentaries,once,week,student,tourism,italy,other,sandwich,0,male,soda,football,1,0,other,65
+119,LHR,economy,more,more often,berliner,music,moreInYear,week,employee,other,france,metal,fruit,3,male,soda,basketball,0,0,paper,64
+120,LHR,first,more,4-8x per year,berliner,sports,moreInYear,week,employee,family,austria,disco,dessert,2,male,soda,tennis,1,0,via travel agency,71
+121,LHR,first,2,4-8x per year,broadsheet,games,once,week,employee,study,czech republic,pop,soup,3,male,other,football,2,0,via travel agency,58
+122,LHR,first,0,1-3x per year,broadsheet,TV series,regularly,week,employee,family,austria,jazz,other,0,female,beer,other,1,1,electronic,74
+123,LHR,business,3,1-3x per year,broadsheet,music,regularly,transit,student,tourism,uk,jazz,other,0,female,wine,other,0,0,electronic,65
+124,LCY,economy,2,4-8x per year,tabloid,TV series,regularly,more,jobless,study,poland,disco,soup,0,female,spirit,tennis,2,1,electronic,50
+125,ARN,economy,3,more often,berliner,sports,regularly,more,pensioner,business,slovakia,other,fruit,0,male,spirit,basketball,1,1,electronic,69
+126,LHR,economy,2,4-8x per year,other,music,regularly,more,businessman,business,other,disco,fruit,0,female,coffee,golf,0,0,electronic,35
+127,VIE,first,4,4-8x per year,tabloid,music,regularly,fewDays,student,business,czech republic,disco,fruit,0,female,water,football,3,0,electronic,71
+128,KSC,economy,more,more often,berliner,movies,moreInYear,more,pensioner,business,slovakia,disco,fruit,0,female,water,football,1,1,electronic,51
+129,VAA,first,1,1-3x per year,other,sports,regularly,transit,other,tourism,finland,disco,vegetarian,0,female,wine,other,2,1,electronic,45
+130,BTS,economy,3,1-3x per year,tabloid,games,regularly,fewDays,employee,other,czech republic,jazz,soup,more,female,wine,golf,1,1,electronic,71
+131,ARN,economy,0,more often,berliner,TV series,moreInYear,more,jobless,family,france,jazz,sandwich,0,female,wine,other,0,1,electronic,71
+132,ARN,business,2,4-8x per year,broadsheet,music,regularly,more,employee,study,sweden,jazz,other,3,male,wine,football,1,1,paper,71
+133,VAA,economy,1,more often,tabloid,music,regularly,more,other,other,czech republic,jazz,dessert,more,male,wine,hockey,0,1,other,71
+134,BRS,first,more,more often,tabloid,sports,regularly,transit,other,study,uk,jazz,sandwich,4,female,wine,other,2,1,paper,71
+135,ARN,economy,3,4-8x per year,tabloid,games,once,fewDays,pensioner,tourism,sweden,jazz,dessert,2,male,soda,tennis,2,1,electronic,52
+136,CGN,economy,3,1-3x per year,other,TV series,once,week,businessman,tourism,czech republic,jazz,dessert,1,male,spirit,basketball,0,0,via travel agency,47
+137,ARN,economy,0,4-8x per year,other,games,moreInYear,fewDays,jobless,tourism,france,jazz,dessert,4,female,coffee,basketball,1,1,paper,52
+138,ARN,economy,1,more often,berliner,movies,moreInYear,more,other,tourism,france,jazz,dessert,0,male,soda,hockey,0,0,other,52
+139,CGN,business,2,1-3x per year,other,documentaries,regularly,fewDays,pensioner,tourism,czech republic,disco,dessert,4,female,water,golf,2,1,paper,32
+140,BTS,economy,0,more often,berliner,sports,once,transit,jobless,business,czech republic,other,dessert,0,male,wine,basketball,2,0,via travel agency,24
+141,FRA,business,1,more often,berliner,movies,regularly,transit,other,tourism,other,classical,dessert,2,female,wine,other,0,1,electronic,47
+142,VIE,business,2,more often,tabloid,music,regularly,week,student,family,other,jazz,dessert,4,female,soda,other,3,1,paper,21
+143,LHR,economy,4,4-8x per year,broadsheet,TV series,moreInYear,more,jobless,other,other,classical,dessert,1,female,wine,other,1,1,other,73
+144,VIE,business,0,more often,other,music,regularly,transit,student,business,other,classical,dessert,more,male,coffee,basketball,2,0,other,39
+145,FRA,business,0,1-3x per year,tabloid,documentaries,regularly,more,pensioner,family,other,metal,dessert,4,female,coffee,basketball,1,1,paper,75
+146,ARN,economy,more,4-8x per year,berliner,TV series,moreInYear,more,jobless,study,other,metal,dessert,4,female,wine,basketball,2,0,via travel agency,20
+147,VIE,economy,1,4-8x per year,berliner,music,moreInYear,week,pensioner,study,other,metal,dessert,4,male,beer,tennis,1,0,electronic,28
+148,VAA,business,0,4-8x per year,tabloid,music,once,2weeks,employee,tourism,other,metal,sandwich,more,male,soda,other,1,1,via travel agency,28
+149,LHR,economy,3,1-3x per year,tabloid,documentaries,moreInYear,transit,jobless,business,other,metal,sandwich,3,female,tea,tennis,1,0,electronic,28
+150,ARN,economy,1,1-3x per year,berliner,sports,once,transit,employee,study,france,other,sandwich,1,female,coffee,hockey,1,1,via travel agency,28
+151,KSC,business,3,more often,tabloid,games,regularly,2weeks,student,family,slovakia,disco,sandwich,0,male,other,hockey,1,1,other,28
+152,FRA,business,3,4-8x per year,berliner,sports,regularly,fewDays,student,other,germany,metal,sandwich,1,female,other,tennis,2,0,electronic,33
+153,BTS,business,more,1-3x per year,broadsheet,movies,regularly,week,other,family,czech republic,disco,vegetarian,2,female,other,basketball,1,1,electronic,68
+154,BTS,economy,4,1-3x per year,tabloid,games,regularly,more,pensioner,business,czech republic,rock,dessert,1,female,coffee,hockey,1,1,electronic,68
+155,VIE,economy,0,1-3x per year,berliner,TV series,once,transit,other,family,austria,classical,vegetarian,3,male,coffee,tennis,1,0,other,68
+156,VAA,business,more,4-8x per year,broadsheet,sports,moreInYear,2weeks,student,business,czech republic,jazz,other,0,female,beer,tennis,1,0,via travel agency,68
+157,VIE,economy,3,1-3x per year,broadsheet,music,once,week,pensioner,tourism,czech republic,jazz,soup,1,male,water,golf,1,0,other,68
+158,VIE,economy,3,more often,other,music,moreInYear,transit,employee,tourism,czech republic,jazz,fruit,3,male,soda,tennis,0,1,via travel agency,34
+159,LCY,economy,4,1-3x per year,other,sports,moreInYear,transit,jobless,family,poland,jazz,other,3,male,water,tennis,2,1,via travel agency,69
+160,VIE,economy,1,more often,berliner,documentaries,moreInYear,transit,businessman,family,austria,jazz,other,4,female,spirit,tennis,1,0,electronic,29
+161,BRS,economy,4,more often,berliner,documentaries,regularly,transit,businessman,other,uk,jazz,other,0,female,soda,golf,1,0,other,29
+162,KSC,economy,0,more often,berliner,documentaries,once,transit,employee,business,slovakia,metal,other,2,female,spirit,golf,1,1,other,38
+163,BFG,economy,3,1-3x per year,broadsheet,TV series,once,transit,jobless,business,czech republic,disco,other,2,female,beer,other,4,0,paper,68
+164,FRA,business,1,4-8x per year,berliner,movies,moreInYear,transit,pensioner,study,germany,classical,other,1,female,water,hockey,1,0,paper,75
+165,VAA,economy,3,more often,other,sports,moreInYear,transit,employee,study,czech republic,disco,other,more,female,wine,tennis,1,0,electronic,46
+166,BFG,business,more,more often,tabloid,documentaries,regularly,2weeks,other,business,czech republic,other,dessert,4,female,coffee,golf,1,0,paper,69
+167,VIE,business,2,more often,other,movies,once,fewDays,employee,other,austria,other,dessert,4,male,wine,other,4,1,electronic,54
+168,BRS,economy,1,4-8x per year,other,sports,once,2weeks,jobless,family,uk,other,fruit,2,female,coffee,other,1,0,via travel agency,47
+169,VIE,business,more,more often,tabloid,music,regularly,fewDays,employee,family,austria,other,fruit,4,male,other,hockey,2,0,electronic,47
+170,BFG,first,4,more often,broadsheet,sports,moreInYear,more,pensioner,other,czech republic,other,fruit,2,male,soda,basketball,1,1,paper,47
+171,VIE,first,more,more often,tabloid,documentaries,moreInYear,week,businessman,other,czech republic,other,fruit,1,female,spirit,tennis,1,1,electronic,47
+172,KSC,economy,more,more often,other,games,moreInYear,2weeks,student,tourism,slovakia,other,fruit,1,female,other,golf,0,0,via travel agency,47
+173,HEL,first,3,more often,other,sports,regularly,fewDays,student,other,italy,jazz,fruit,4,female,beer,football,1,1,paper,47
+174,ARN,economy,1,more often,other,music,regularly,more,student,business,france,jazz,fruit,3,male,other,other,1,1,electronic,67
+175,ARN,economy,3,4-8x per year,berliner,music,once,more,employee,family,france,jazz,sandwich,3,female,tea,basketball,2,1,via travel agency,67
+176,LCY,business,1,1-3x per year,other,games,moreInYear,more,student,tourism,poland,jazz,sandwich,more,female,water,basketball,1,1,electronic,60
+177,VAA,first,0,4-8x per year,tabloid,sports,regularly,more,employee,other,finland,jazz,vegetarian,4,female,other,hockey,1,1,electronic,29
+178,VAA,first,3,4-8x per year,tabloid,sports,moreInYear,more,student,business,czech republic,jazz,fruit,more,female,spirit,golf,1,1,via travel agency,69
+179,FRA,economy,0,4-8x per year,tabloid,music,once,2weeks,other,family,germany,jazz,fruit,more,female,beer,other,0,1,electronic,29
+180,FRA,first,more,1-3x per year,tabloid,music,moreInYear,fewDays,other,business,germany,jazz,fruit,3,male,tea,football,2,1,paper,74
+181,BTS,economy,3,4-8x per year,berliner,games,once,2weeks,jobless,study,czech republic,jazz,fruit,1,female,tea,golf,0,1,via travel agency,26
+182,BFG,economy,4,4-8x per year,berliner,music,once,transit,pensioner,tourism,czech republic,other,fruit,3,female,beer,golf,0,0,electronic,32
+183,VIE,business,more,more often,broadsheet,music,moreInYear,transit,student,tourism,other,classical,fruit,4,female,wine,basketball,2,0,via travel agency,75
+184,KSC,business,more,more often,broadsheet,TV series,moreInYear,more,businessman,study,other,other,fruit,0,male,tea,other,0,1,paper,75
+185,VAA,business,3,1-3x per year,broadsheet,games,once,fewDays,businessman,business,other,metal,fruit,1,male,coffee,football,0,0,paper,75
+186,VAA,economy,1,more often,tabloid,documentaries,once,fewDays,businessman,family,other,disco,fruit,2,male,soda,golf,1,0,via travel agency,75
+187,LHR,first,more,1-3x per year,berliner,TV series,moreInYear,fewDays,businessman,other,other,pop,sandwich,4,male,soda,other,2,1,electronic,75
+188,BTS,first,2,4-8x per year,berliner,music,moreInYear,transit,businessman,other,other,jazz,other,1,male,spirit,hockey,1,1,electronic,75
+189,BTS,first,4,more often,other,games,once,transit,businessman,business,other,jazz,soup,3,male,beer,hockey,0,0,other,74
+190,BTS,first,4,more often,berliner,movies,regularly,transit,businessman,tourism,other,disco,dessert,more,male,tea,tennis,0,0,via travel agency,75
+191,BTS,business,4,more often,berliner,games,once,transit,businessman,tourism,other,other,other,0,male,tea,football,1,0,other,75
+192,VAA,economy,0,more often,tabloid,documentaries,moreInYear,transit,businessman,tourism,czech republic,disco,dessert,0,male,soda,basketball,0,0,via travel agency,75
+193,BTS,economy,4,4-8x per year,broadsheet,movies,regularly,transit,other,tourism,czech republic,disco,other,1,male,soda,hockey,0,1,via travel agency,75
+194,VAA,first,more,1-3x per year,tabloid,sports,moreInYear,transit,pensioner,business,finland,disco,vegetarian,4,male,wine,other,2,1,via travel agency,34
+195,ARN,business,3,more often,other,movies,moreInYear,more,employee,study,czech republic,disco,fruit,3,male,soda,basketball,2,1,via travel agency,69
+196,VAA,economy,2,1-3x per year,other,sports,once,2weeks,businessman,family,czech republic,disco,dessert,2,male,tea,tennis,1,0,via travel agency,45
+197,VAA,business,4,4-8x per year,berliner,games,once,more,businessman,other,czech republic,disco,other,4,male,water,hockey,1,0,paper,30
+198,VAA,economy,1,more often,broadsheet,sports,regularly,more,jobless,other,czech republic,disco,other,3,male,tea,basketball,2,0,other,63
+199,HEL,first,more,4-8x per year,tabloid,music,once,fewDays,student,study,italy,disco,fruit,3,male,beer,basketball,1,0,electronic,25
+200,BRS,first,4,more often,other,documentaries,moreInYear,fewDays,employee,study,uk,other,fruit,3,female,spirit,basketball,1,1,paper,29
+201,KSC,economy,more,more often,broadsheet,sports,once,transit,other,other,slovakia,disco,other,3,female,water,basketball,0,0,via travel agency,65
+202,BFG,economy,3,4-8x per year,berliner,games,once,more,employee,study,czech republic,jazz,fruit,2,female,beer,basketball,2,1,via travel agency,24
+203,VIE,economy,2,1-3x per year,tabloid,games,moreInYear,week,other,tourism,austria,disco,sandwich,4,female,beer,basketball,0,1,other,27
+204,ARN,economy,1,1-3x per year,berliner,music,moreInYear,2weeks,jobless,tourism,sweden,disco,sandwich,2,female,water,basketball,1,1,via travel agency,37
+205,BTS,business,1,4-8x per year,broadsheet,movies,regularly,2weeks,pensioner,business,czech republic,disco,vegetarian,0,female,beer,basketball,1,0,other,62
+206,LHR,economy,4,more often,broadsheet,music,moreInYear,fewDays,jobless,other,other,disco,fruit,0,female,other,other,0,1,other,71
+207,ARN,economy,more,1-3x per year,other,movies,regularly,week,pensioner,business,sweden,disco,fruit,3,female,soda,hockey,1,0,other,73
+208,ARN,economy,4,4-8x per year,tabloid,documentaries,regularly,week,jobless,family,slovakia,other,fruit,4,female,other,tennis,2,0,via travel agency,62
+209,CGN,first,1,more often,tabloid,movies,regularly,week,other,business,czech republic,disco,fruit,4,female,beer,tennis,1,1,paper,39
+210,ARN,first,more,1-3x per year,other,music,once,week,student,study,slovakia,jazz,fruit,2,male,other,basketball,2,0,via travel agency,20
+211,ARN,business,2,1-3x per year,tabloid,documentaries,regularly,week,other,family,slovakia,classical,fruit,3,male,soda,football,1,1,via travel agency,41
+212,ARN,first,3,1-3x per year,broadsheet,games,regularly,more,employee,business,slovakia,rock,fruit,more,male,coffee,hockey,2,1,paper,57
+213,CGN,economy,3,1-3x per year,other,sports,regularly,more,jobless,other,czech republic,rock,fruit,1,male,beer,tennis,0,0,electronic,28
+214,LCY,economy,0,4-8x per year,broadsheet,movies,moreInYear,more,jobless,tourism,poland,classical,fruit,1,male,soda,football,1,1,electronic,58
+215,FRA,economy,more,1-3x per year,broadsheet,documentaries,regularly,more,businessman,tourism,germany,disco,dessert,more,male,beer,football,4,1,electronic,58
+216,VIE,economy,1,more often,other,TV series,once,more,other,tourism,czech republic,disco,soup,4,male,wine,hockey,1,0,electronic,29
+217,VIE,business,more,4-8x per year,berliner,music,regularly,transit,student,study,czech republic,disco,vegetarian,2,female,beer,football,1,0,electronic,38
+218,FRA,economy,2,more often,tabloid,movies,moreInYear,transit,student,family,czech republic,disco,fruit,4,female,beer,tennis,1,0,electronic,38
+219,FRA,business,0,more often,berliner,sports,once,week,student,study,austria,disco,other,3,female,beer,basketball,1,1,electronic,20
+220,FRA,first,3,more often,berliner,games,once,2weeks,other,business,other,disco,soup,more,female,coffee,other,2,1,electronic,34
+221,FRA,business,4,more often,tabloid,documentaries,regularly,fewDays,student,business,slovakia,classical,other,2,female,spirit,golf,2,0,electronic,63
+222,FRA,economy,more,1-3x per year,tabloid,TV series,moreInYear,more,other,business,czech republic,other,sandwich,more,male,beer,other,2,1,electronic,37
+223,FRA,business,1,1-3x per year,broadsheet,games,once,week,student,other,czech republic,disco,fruit,1,male,coffee,golf,1,0,electronic,33
+224,FRA,business,4,4-8x per year,tabloid,sports,once,more,student,tourism,slovakia,disco,soup,4,male,coffee,tennis,1,1,electronic,28
+225,FRA,business,0,more often,tabloid,documentaries,regularly,fewDays,pensioner,study,slovakia,metal,fruit,more,male,beer,tennis,2,1,electronic,57
+226,FRA,business,more,4-8x per year,other,movies,regularly,fewDays,employee,study,slovakia,disco,sandwich,1,male,other,golf,2,0,electronic,75
+227,BRS,business,4,1-3x per year,other,TV series,moreInYear,week,employee,study,uk,jazz,sandwich,1,male,soda,football,2,0,electronic,72
+228,BRS,economy,1,more often,berliner,movies,moreInYear,more,student,study,uk,jazz,sandwich,1,female,coffee,tennis,2,1,electronic,55
+229,LCY,business,4,1-3x per year,tabloid,TV series,regularly,2weeks,employee,study,poland,jazz,sandwich,1,male,coffee,basketball,1,1,electronic,34
+230,ARN,business,1,1-3x per year,other,sports,once,more,employee,study,france,jazz,sandwich,1,female,wine,hockey,2,0,electronic,28
+231,BRS,business,0,more often,tabloid,music,regularly,2weeks,student,other,uk,jazz,sandwich,1,female,tea,basketball,2,0,electronic,39
+232,FRA,economy,2,more often,broadsheet,TV series,moreInYear,fewDays,jobless,other,germany,jazz,fruit,1,female,beer,golf,2,1,electronic,39
+233,BTS,first,0,more often,berliner,games,regularly,more,student,other,czech republic,classical,fruit,0,male,coffee,golf,1,0,other,39
+234,VAA,economy,more,1-3x per year,other,documentaries,once,transit,jobless,other,czech republic,other,fruit,0,female,water,other,1,1,electronic,52
+235,ARN,first,0,more often,broadsheet,music,moreInYear,week,employee,tourism,slovakia,pop,fruit,0,male,other,tennis,3,1,via travel agency,52
+236,ARN,business,4,more often,berliner,TV series,once,fewDays,other,family,slovakia,jazz,sandwich,3,male,wine,other,0,0,electronic,52
+237,BFG,first,3,more often,broadsheet,movies,moreInYear,more,student,family,czech republic,disco,sandwich,3,male,wine,golf,1,0,electronic,52
+238,ARN,first,3,4-8x per year,berliner,sports,moreInYear,week,other,family,france,disco,sandwich,more,female,other,basketball,3,1,other,52
+239,LHR,economy,0,1-3x per year,other,sports,regularly,2weeks,pensioner,family,other,disco,sandwich,3,male,beer,tennis,2,0,paper,52
+240,VIE,economy,0,1-3x per year,berliner,sports,moreInYear,2weeks,pensioner,family,austria,classical,sandwich,0,male,tea,football,1,1,paper,52
+241,VIE,first,more,more often,tabloid,documentaries,moreInYear,2weeks,employee,family,czech republic,classical,dessert,1,male,tea,hockey,2,1,via travel agency,52
+242,KSC,economy,more,more often,tabloid,music,once,2weeks,businessman,family,slovakia,metal,other,2,female,soda,golf,1,1,other,52
+243,BTS,economy,4,4-8x per year,tabloid,music,moreInYear,week,jobless,study,czech republic,classical,other,0,male,soda,football,2,0,electronic,35
+244,VIE,economy,3,1-3x per year,broadsheet,music,moreInYear,fewDays,employee,other,austria,jazz,other,0,male,wine,golf,4,1,other,35
+245,BTS,economy,0,4-8x per year,broadsheet,documentaries,regularly,fewDays,pensioner,family,uk,classical,other,3,female,wine,tennis,1,0,via travel agency,35
+246,VIE,first,4,4-8x per year,berliner,TV series,regularly,fewDays,businessman,family,czech republic,other,sandwich,3,male,tea,hockey,1,1,other,36
+247,VIE,business,1,4-8x per year,tabloid,movies,once,2weeks,businessman,family,slovakia,disco,soup,4,female,water,hockey,1,1,via travel agency,37
+248,HEL,first,2,4-8x per year,berliner,sports,regularly,fewDays,businessman,tourism,czech republic,other,sandwich,2,male,wine,hockey,2,1,other,69
+249,FRA,economy,2,4-8x per year,berliner,documentaries,moreInYear,transit,employee,tourism,czech republic,classical,sandwich,2,male,beer,other,1,0,paper,68
+250,HEL,first,3,4-8x per year,other,sports,moreInYear,fewDays,student,tourism,poland,other,soup,3,male,soda,hockey,0,0,other,72
+251,VAA,economy,4,4-8x per year,broadsheet,sports,moreInYear,more,jobless,tourism,uk,disco,sandwich,0,male,beer,golf,2,1,electronic,72
+252,BTS,first,4,4-8x per year,berliner,sports,regularly,more,other,tourism,czech republic,disco,soup,0,male,beer,golf,1,0,electronic,72
+253,VAA,economy,more,4-8x per year,other,documentaries,regularly,more,employee,tourism,finland,classical,other,more,female,wine,hockey,1,1,electronic,72
+254,LHR,first,more,more often,tabloid,music,regularly,week,pensioner,tourism,other,pop,sandwich,2,female,other,football,1,0,electronic,72
+255,ARN,economy,1,more often,berliner,music,moreInYear,week,jobless,tourism,sweden,other,sandwich,more,male,spirit,tennis,1,1,via travel agency,72
+256,VIE,economy,4,4-8x per year,berliner,TV series,regularly,fewDays,other,tourism,austria,metal,sandwich,1,male,coffee,golf,2,0,via travel agency,72
+257,BFG,first,0,1-3x per year,broadsheet,sports,moreInYear,week,employee,tourism,czech republic,classical,fruit,more,male,tea,golf,3,0,other,72
+258,VIE,business,3,more often,tabloid,documentaries,once,fewDays,student,tourism,slovakia,pop,dessert,4,male,spirit,basketball,1,0,electronic,72
+259,VIE,first,3,4-8x per year,tabloid,movies,regularly,transit,pensioner,tourism,poland,other,soup,0,male,spirit,football,2,1,via travel agency,26
+260,VIE,first,3,more often,other,music,once,2weeks,businessman,tourism,france,metal,soup,4,female,coffee,hockey,2,0,via travel agency,75
+261,VIE,economy,3,4-8x per year,berliner,movies,regularly,fewDays,jobless,tourism,czech republic,classical,soup,more,female,other,golf,1,0,paper,75
+262,VIE,business,3,4-8x per year,broadsheet,sports,once,week,student,family,czech republic,jazz,soup,0,male,water,hockey,0,1,via travel agency,35
+263,VIE,economy,3,4-8x per year,berliner,movies,moreInYear,fewDays,other,family,other,disco,soup,more,female,wine,tennis,2,1,paper,69
+264,VIE,economy,3,1-3x per year,broadsheet,TV series,regularly,week,student,family,czech republic,disco,soup,more,male,coffee,golf,0,1,via travel agency,58
+265,VIE,first,2,more often,berliner,music,once,2weeks,employee,family,czech republic,disco,soup,more,male,soda,hockey,0,1,electronic,58
+266,KSC,economy,more,1-3x per year,other,movies,moreInYear,2weeks,businessman,family,slovakia,disco,soup,3,male,other,football,2,1,electronic,58
+267,CGN,economy,1,4-8x per year,tabloid,TV series,regularly,transit,jobless,family,czech republic,disco,soup,3,male,water,football,1,1,electronic,58
+268,VIE,economy,2,1-3x per year,tabloid,TV series,moreInYear,transit,student,family,czech republic,disco,other,4,male,spirit,other,1,1,electronic,58
+269,ARN,economy,more,more often,tabloid,games,moreInYear,transit,businessman,tourism,france,rock,dessert,0,male,wine,football,2,0,electronic,56
+270,BFG,economy,more,1-3x per year,tabloid,music,moreInYear,transit,jobless,tourism,czech republic,metal,soup,3,male,beer,basketball,0,1,electronic,29
+271,KSC,business,3,4-8x per year,broadsheet,TV series,regularly,transit,student,tourism,slovakia,classical,fruit,3,male,water,basketball,1,1,electronic,29
+284,VIE,business,2,more often,broadsheet,documentaries,regularly,2weeks,businessman,family,czech republic,metal,other,2,male,beer,tennis,1,0,via travel agency,26
+285,FRA,economy,0,more often,broadsheet,games,once,transit,businessman,tourism,germany,jazz,soup,3,female,beer,tennis,0,0,other,36
+286,VIE,economy,3,more often,broadsheet,movies,regularly,2weeks,jobless,family,austria,disco,other,2,male,soda,hockey,1,1,paper,29
+287,BTS,business,3,1-3x per year,other,music,regularly,transit,student,family,czech republic,pop,other,more,female,water,hockey,0,0,paper,74
+288,KSC,economy,more,4-8x per year,broadsheet,sports,regularly,transit,student,family,slovakia,metal,sandwich,0,female,spirit,basketball,0,0,paper,39
+289,KSC,business,3,4-8x per year,broadsheet,movies,moreInYear,fewDays,pensioner,business,slovakia,metal,sandwich,0,male,soda,golf,2,0,other,41
+290,KSC,business,3,4-8x per year,broadsheet,documentaries,regularly,more,pensioner,family,czech republic,pop,sandwich,0,male,spirit,tennis,0,1,paper,36
+291,KSC,first,0,more often,tabloid,documentaries,once,transit,other,study,poland,classical,sandwich,0,male,other,basketball,1,0,other,23
+292,KSC,first,4,1-3x per year,tabloid,movies,once,fewDays,student,tourism,other,jazz,soup,0,female,water,tennis,2,0,via travel agency,65
+293,KSC,economy,0,4-8x per year,berliner,games,once,fewDays,jobless,tourism,poland,pop,sandwich,0,male,wine,hockey,1,0,via travel agency,45
+294,KSC,first,4,more often,broadsheet,documentaries,regularly,fewDays,student,tourism,poland,jazz,sandwich,1,male,coffee,other,0,1,other,45
+295,BFG,business,0,more often,other,movies,once,fewDays,other,tourism,poland,disco,sandwich,1,male,wine,football,0,0,other,45
+308,BFG,business,0,more often,other,documentaries,regularly,2weeks,other,family,czech republic,jazz,sandwich,0,female,tea,other,1,1,other,62
+309,VAA,economy,1,1-3x per year,broadsheet,sports,once,week,jobless,family,finland,jazz,sandwich,0,female,tea,hockey,2,0,via travel agency,31
+310,LCY,economy,0,1-3x per year,broadsheet,movies,moreInYear,transit,student,family,poland,jazz,sandwich,2,female,beer,basketball,2,0,via travel agency,57
+311,HEL,business,2,more often,other,sports,moreInYear,week,businessman,family,italy,jazz,sandwich,2,female,wine,golf,1,1,via travel agency,29
+312,VAA,first,3,4-8x per year,tabloid,sports,once,2weeks,other,family,france,other,sandwich,2,male,tea,basketball,1,1,via travel agency,52
+313,VAA,first,more,1-3x per year,other,sports,moreInYear,fewDays,pensioner,family,slovakia,metal,fruit,0,female,coffee,hockey,2,1,via travel agency,54
+314,VAA,business,3,1-3x per year,berliner,sports,once,week,student,family,france,metal,soup,1,female,soda,hockey,1,1,via travel agency,34
+315,VAA,business,0,1-3x per year,berliner,sports,once,more,student,family,poland,metal,soup,3,female,soda,tennis,1,0,via travel agency,34
+316,VAA,economy,0,4-8x per year,tabloid,music,regularly,transit,pensioner,other,germany,metal,soup,more,male,spirit,golf,2,0,via travel agency,34
+317,VAA,first,2,more often,broadsheet,games,once,fewDays,pensioner,business,austria,rock,soup,3,male,wine,basketball,1,1,via travel agency,34
+318,VAA,business,4,1-3x per year,tabloid,sports,moreInYear,week,employee,business,slovakia,rock,soup,0,female,beer,hockey,1,0,via travel agency,34
+319,VAA,economy,more,1-3x per year,broadsheet,sports,moreInYear,week,other,tourism,austria,metal,soup,0,female,other,hockey,2,0,via travel agency,34
+332,FRA,first,1,more often,broadsheet,games,moreInYear,more,employee,tourism,germany,metal,soup,3,male,water,other,1,0,electronic,18
+333,ARN,business,4,1-3x per year,tabloid,movies,regularly,more,student,business,sweden,disco,soup,0,male,water,football,1,1,electronic,18
+334,ARN,business,4,more often,broadsheet,TV series,moreInYear,2weeks,student,business,slovakia,classical,soup,1,male,wine,hockey,2,1,via travel agency,35
+335,LHR,economy,4,more often,tabloid,movies,once,week,jobless,study,other,classical,soup,0,female,other,basketball,3,1,via travel agency,21
+336,LCY,economy,3,4-8x per year,other,sports,moreInYear,fewDays,pensioner,study,poland,metal,soup,more,female,beer,basketball,1,0,other,73
+337,LHR,business,3,1-3x per year,broadsheet,documentaries,moreInYear,2weeks,businessman,other,other,metal,dessert,0,male,beer,golf,2,0,paper,45
+338,VIE,economy,0,more often,berliner,music,moreInYear,2weeks,student,family,slovakia,metal,sandwich,2,male,wine,football,2,1,electronic,58
+339,VIE,first,2,more often,tabloid,movies,moreInYear,more,pensioner,tourism,austria,metal,fruit,0,male,soda,hockey,2,1,via travel agency,59
+340,BTS,business,1,1-3x per year,berliner,documentaries,once,fewDays,employee,family,czech republic,metal,other,0,male,water,basketball,0,0,paper,59
+341,CGN,economy,3,4-8x per year,broadsheet,sports,regularly,2weeks,employee,business,czech republic,metal,other,0,male,soda,golf,3,0,other,24
+342,ARN,first,0,1-3x per year,broadsheet,games,regularly,week,pensioner,study,france,metal,dessert,0,male,spirit,basketball,1,1,via travel agency,24
+343,VIE,first,0,4-8x per year,other,TV series,regularly,more,pensioner,other,france,other,fruit,0,male,other,football,2,1,via travel agency,24
+357,VAA,economy,3,4-8x per year,other,games,once,2weeks,pensioner,other,finland,jazz,other,1,male,other,golf,2,0,via travel agency,60
+358,BFG,first,more,1-3x per year,broadsheet,movies,moreInYear,more,pensioner,tourism,czech republic,metal,other,more,female,tea,other,1,1,paper,60
+359,VIE,economy,0,1-3x per year,berliner,movies,moreInYear,week,student,business,czech republic,jazz,other,2,female,wine,golf,1,1,via travel agency,60
+360,CGN,business,0,more often,tabloid,games,regularly,week,other,other,czech republic,jazz,fruit,2,female,coffee,football,2,1,other,60
+361,FRA,business,0,more often,other,music,regularly,more,businessman,business,germany,jazz,fruit,3,female,tea,football,2,0,electronic,60
+362,LHR,business,more,4-8x per year,broadsheet,movies,regularly,fewDays,student,business,czech republic,jazz,other,4,female,water,football,1,0,electronic,38
+363,LHR,first,3,1-3x per year,broadsheet,games,moreInYear,2weeks,employee,family,czech republic,jazz,dessert,3,female,beer,tennis,1,0,electronic,72
+364,ARN,first,4,4-8x per year,berliner,documentaries,once,2weeks,other,tourism,france,jazz,dessert,1,male,tea,tennis,3,0,via travel agency,42
+365,BRS,economy,4,4-8x per year,other,movies,once,2weeks,jobless,tourism,uk,rock,other,4,female,water,tennis,1,0,electronic,70
+366,LHR,economy,1,1-3x per year,berliner,TV series,once,2weeks,jobless,business,czech republic,classical,soup,3,female,coffee,golf,0,0,paper,57
+367,VIE,economy,3,more often,broadsheet,documentaries,regularly,2weeks,jobless,tourism,austria,pop,soup,more,male,other,tennis,2,0,paper,36
+368,BFG,first,4,1-3x per year,berliner,sports,regularly,2weeks,other,study,czech republic,disco,fruit,3,female,beer,football,0,1,electronic,38
+381,BRS,economy,2,4-8x per year,tabloid,documentaries,once,more,employee,tourism,uk,jazz,fruit,3,male,spirit,golf,1,0,paper,65
+382,VAA,economy,3,1-3x per year,tabloid,sports,moreInYear,more,employee,tourism,finland,jazz,fruit,1,female,coffee,hockey,1,0,other,74
+383,ARN,economy,0,4-8x per year,other,games,moreInYear,more,businessman,tourism,sweden,jazz,other,1,female,other,basketball,0,0,electronic,74
+384,LCY,economy,4,4-8x per year,tabloid,documentaries,regularly,more,employee,tourism,poland,disco,sandwich,1,male,wine,golf,0,1,other,74
+385,ARN,economy,more,more often,broadsheet,sports,moreInYear,more,businessman,study,sweden,disco,soup,1,female,coffee,tennis,0,1,electronic,74
+386,FRA,economy,more,4-8x per year,tabloid,sports,moreInYear,fewDays,pensioner,study,germany,disco,soup,1,female,beer,basketball,0,0,other,74
+387,FRA,first,3,more often,tabloid,games,once,fewDays,student,family,czech republic,disco,other,1,male,other,golf,1,0,paper,74
+388,FRA,business,3,1-3x per year,berliner,sports,moreInYear,fewDays,employee,business,italy,disco,other,1,male,beer,tennis,2,1,electronic,43
+389,FRA,business,0,more often,berliner,music,regularly,fewDays,other,business,czech republic,disco,vegetarian,1,female,wine,hockey,2,0,via travel agency,22
+390,FRA,economy,more,4-8x per year,tabloid,movies,once,fewDays,jobless,family,sweden,disco,sandwich,1,male,beer,football,1,0,electronic,48
+391,VIE,business,2,4-8x per year,other,documentaries,once,fewDays,other,family,austria,disco,other,2,female,other,tennis,0,1,electronic,49
+392,HEL,first,0,1-3x per year,berliner,games,regularly,fewDays,student,study,italy,metal,dessert,more,male,tea,other,1,1,electronic,31
+393,VAA,business,more,more often,broadsheet,sports,moreInYear,fewDays,businessman,study,finland,classical,fruit,0,male,soda,golf,1,1,electronic,73
+406,VAA,economy,2,4-8x per year,berliner,sports,regularly,more,jobless,other,slovakia,disco,sandwich,more,female,beer,tennis,2,0,paper,66
+407,VIE,economy,2,1-3x per year,tabloid,music,once,more,pensioner,study,czech republic,disco,sandwich,3,male,other,other,2,0,other,50
+408,LHR,economy,3,more often,other,sports,moreInYear,more,other,study,other,disco,soup,1,male,soda,football,1,1,paper,24
+409,VIE,business,3,4-8x per year,berliner,games,moreInYear,more,businessman,other,sweden,disco,dessert,3,female,soda,hockey,1,0,paper,62
+410,VIE,first,3,more often,tabloid,TV series,moreInYear,fewDays,employee,study,czech republic,disco,fruit,0,male,beer,tennis,2,0,via travel agency,48
+411,VIE,economy,0,more often,berliner,sports,once,fewDays,businessman,study,czech republic,disco,sandwich,3,male,tea,tennis,2,0,electronic,39
+412,VIE,economy,4,1-3x per year,broadsheet,music,regularly,more,employee,study,czech republic,disco,sandwich,0,female,spirit,other,2,0,electronic,63
+413,BFG,economy,more,1-3x per year,berliner,music,once,more,jobless,study,czech republic,disco,sandwich,3,female,other,other,2,1,electronic,47
+414,HEL,business,0,more often,other,sports,regularly,fewDays,pensioner,study,italy,disco,sandwich,1,female,water,basketball,1,0,other,20
+415,LHR,economy,3,1-3x per year,broadsheet,games,moreInYear,2weeks,other,study,other,disco,sandwich,1,male,soda,other,2,0,via travel agency,20
+416,BFG,economy,4,more often,tabloid,games,regularly,2weeks,employee,study,czech republic,disco,sandwich,more,male,soda,other,2,1,via travel agency,20
+417,ARN,business,0,more often,broadsheet,music,once,transit,businessman,study,france,disco,sandwich,2,male,water,basketball,1,1,via travel agency,20
+431,LCY,first,1,4-8x per year,tabloid,music,moreInYear,fewDays,pensioner,tourism,poland,disco,fruit,2,male,other,other,2,1,via travel agency,60
+432,ARN,first,4,4-8x per year,tabloid,movies,moreInYear,fewDays,other,other,sweden,jazz,fruit,4,female,soda,other,1,1,other,48
+433,LCY,economy,4,1-3x per year,broadsheet,documentaries,regularly,fewDays,student,family,poland,classical,fruit,more,male,coffee,golf,0,0,via travel agency,40
+434,LCY,economy,1,4-8x per year,berliner,music,once,fewDays,other,study,poland,metal,fruit,0,male,beer,tennis,0,0,paper,43
+435,CGN,first,3,4-8x per year,broadsheet,games,once,fewDays,pensioner,family,czech republic,rock,fruit,4,male,soda,other,1,0,via travel agency,67
+436,VAA,business,more,4-8x per year,broadsheet,games,regularly,fewDays,employee,tourism,czech republic,rock,fruit,1,male,spirit,basketball,0,0,electronic,26
+437,LCY,economy,1,1-3x per year,other,games,moreInYear,week,student,study,poland,classical,fruit,0,female,wine,golf,0,1,paper,50
+438,VIE,business,3,4-8x per year,tabloid,music,regularly,transit,businessman,business,czech republic,other,fruit,4,female,beer,tennis,2,0,paper,65
+439,KSC,business,3,4-8x per year,other,games,regularly,week,pensioner,business,slovakia,metal,other,3,male,other,hockey,2,0,other,42
+440,VIE,economy,3,more often,tabloid,TV series,once,more,businessman,business,czech republic,classical,dessert,0,female,beer,golf,1,0,other,53
+441,BRS,economy,more,more often,berliner,games,moreInYear,more,jobless,business,uk,jazz,dessert,1,male,water,tennis,1,1,paper,42
+442,ARN,business,1,4-8x per year,berliner,documentaries,regularly,more,pensioner,tourism,sweden,jazz,dessert,2,male,water,basketball,2,0,paper,58
+443,BTS,first,more,more often,berliner,documentaries,regularly,more,other,other,czech republic,jazz,dessert,more,female,tea,golf,1,0,electronic,74
+272,VIE,business,2,4-8x per year,tabloid,TV series,once,2weeks,businessman,tourism,france,other,other,4,male,other,golf,1,0,via travel agency,29
+273,FRA,economy,more,1-3x per year,tabloid,TV series,regularly,2weeks,jobless,tourism,germany,jazz,sandwich,1,female,beer,basketball,2,1,via travel agency,29
+274,ARN,economy,0,1-3x per year,tabloid,documentaries,once,2weeks,other,tourism,france,jazz,sandwich,4,female,spirit,hockey,1,0,via travel agency,29
+275,CGN,business,4,1-3x per year,other,sports,regularly,fewDays,employee,tourism,czech republic,rock,sandwich,2,male,beer,basketball,1,0,via travel agency,31
+276,LCY,business,4,4-8x per year,broadsheet,sports,regularly,transit,pensioner,tourism,poland,classical,soup,4,male,spirit,football,0,1,via travel agency,65
+277,ARN,economy,4,1-3x per year,other,sports,once,2weeks,pensioner,tourism,france,jazz,other,1,male,wine,tennis,3,0,via travel agency,52
+278,VAA,economy,2,1-3x per year,other,sports,moreInYear,transit,student,tourism,finland,jazz,vegetarian,0,male,beer,other,2,0,other,66
+279,VAA,economy,1,4-8x per year,other,music,moreInYear,week,pensioner,tourism,germany,disco,sandwich,2,male,water,other,2,1,other,23
+280,VAA,economy,4,1-3x per year,other,sports,once,fewDays,jobless,business,poland,other,sandwich,more,male,tea,golf,1,0,paper,33
+281,VAA,economy,more,4-8x per year,berliner,sports,once,2weeks,jobless,family,austria,metal,sandwich,more,male,wine,football,2,0,electronic,29
+282,VAA,first,2,more often,berliner,music,regularly,week,other,business,czech republic,disco,soup,2,male,beer,tennis,0,1,via travel agency,21
+283,LCY,first,more,1-3x per year,tabloid,music,regularly,week,employee,study,poland,disco,sandwich,0,male,other,golf,1,1,electronic,26
+296,ARN,business,1,1-3x per year,broadsheet,movies,regularly,fewDays,pensioner,tourism,poland,other,sandwich,4,male,coffee,football,1,0,via travel agency,45
+297,ARN,economy,3,1-3x per year,other,music,once,fewDays,jobless,tourism,poland,metal,sandwich,1,male,other,basketball,2,1,paper,45
+298,VAA,economy,1,4-8x per year,berliner,sports,once,fewDays,other,other,italy,metal,sandwich,4,male,soda,basketball,2,1,electronic,45
+299,VAA,business,2,more often,broadsheet,sports,regularly,fewDays,employee,business,poland,jazz,sandwich,more,male,spirit,hockey,1,0,electronic,45
+300,VAA,first,more,1-3x per year,broadsheet,sports,regularly,fewDays,student,business,austria,jazz,soup,2,male,other,basketball,2,0,paper,73
+301,VAA,economy,1,1-3x per year,broadsheet,documentaries,moreInYear,2weeks,jobless,business,germany,jazz,soup,0,male,beer,football,2,0,via travel agency,69
+302,VAA,first,3,1-3x per year,other,music,once,transit,other,business,finland,jazz,sandwich,0,male,other,other,3,0,paper,65
+303,VAA,economy,1,more often,broadsheet,sports,moreInYear,2weeks,jobless,business,sweden,jazz,fruit,0,female,tea,football,1,1,via travel agency,30
+304,VAA,first,more,4-8x per year,broadsheet,sports,once,week,pensioner,business,france,jazz,fruit,0,female,water,football,1,1,electronic,31
+305,VAA,first,2,4-8x per year,tabloid,sports,once,week,businessman,business,italy,jazz,fruit,0,female,other,football,2,1,electronic,70
+306,VAA,economy,2,1-3x per year,broadsheet,sports,moreInYear,transit,jobless,business,czech republic,jazz,fruit,0,male,spirit,football,1,0,electronic,41
+307,BRS,economy,more,more often,berliner,games,regularly,transit,jobless,business,uk,jazz,fruit,0,female,other,football,1,1,via travel agency,50
+320,VAA,economy,0,more often,berliner,TV series,once,week,other,tourism,czech republic,disco,soup,0,female,wine,hockey,0,1,via travel agency,34
+321,CGN,economy,3,4-8x per year,berliner,TV series,moreInYear,more,businessman,family,czech republic,pop,soup,0,female,tea,other,0,0,electronic,34
+322,BRS,business,2,more often,broadsheet,games,moreInYear,week,student,family,uk,metal,soup,0,male,soda,hockey,1,1,electronic,34
+323,VIE,economy,2,1-3x per year,other,games,moreInYear,transit,businessman,family,austria,metal,sandwich,0,male,tea,basketball,3,0,electronic,34
+324,LHR,economy,4,4-8x per year,broadsheet,sports,once,more,other,study,other,metal,dessert,0,male,beer,football,1,1,electronic,34
+325,VAA,first,more,1-3x per year,other,games,regularly,more,employee,tourism,finland,metal,vegetarian,0,male,soda,football,1,1,electronic,34
+326,VIE,first,more,4-8x per year,other,sports,once,fewDays,student,family,czech republic,metal,sandwich,0,female,wine,golf,1,0,electronic,65
+327,VAA,economy,3,4-8x per year,other,games,regularly,fewDays,employee,tourism,finland,metal,other,3,male,water,basketball,2,1,electronic,65
+328,VAA,business,more,4-8x per year,berliner,sports,once,fewDays,businessman,tourism,finland,metal,fruit,1,female,spirit,hockey,2,0,electronic,65
+329,BTS,first,more,4-8x per year,tabloid,documentaries,regularly,week,businessman,tourism,czech republic,pop,soup,1,male,coffee,football,0,0,electronic,65
+330,ARN,economy,4,1-3x per year,broadsheet,games,regularly,fewDays,employee,tourism,france,classical,soup,1,male,spirit,basketball,1,0,electronic,65
+331,KSC,economy,4,more often,tabloid,TV series,once,transit,jobless,other,slovakia,classical,soup,1,female,other,football,1,1,electronic,65
+344,LCY,economy,2,more often,tabloid,movies,moreInYear,2weeks,jobless,study,france,other,sandwich,0,male,tea,basketball,0,0,via travel agency,24
+345,LCY,economy,4,1-3x per year,tabloid,documentaries,once,week,employee,tourism,france,other,fruit,0,male,tea,golf,1,0,paper,73
+346,LCY,business,more,4-8x per year,broadsheet,TV series,moreInYear,more,other,other,france,other,fruit,0,male,spirit,tennis,1,1,electronic,43
+347,BTS,economy,more,more often,other,sports,regularly,more,pensioner,tourism,france,other,other,2,male,coffee,basketball,1,0,via travel agency,58
+348,HEL,first,4,more often,broadsheet,music,regularly,transit,student,business,france,other,dessert,more,male,wine,other,0,0,other,34
+349,VIE,business,1,more often,tabloid,music,regularly,fewDays,businessman,other,poland,other,soup,0,male,coffee,basketball,0,1,paper,34
+350,VIE,economy,2,1-3x per year,other,documentaries,regularly,transit,jobless,other,poland,other,fruit,0,male,other,football,2,1,via travel agency,56
+351,ARN,economy,2,4-8x per year,broadsheet,documentaries,once,week,student,tourism,poland,other,fruit,4,male,other,basketball,0,1,via travel agency,50
+352,VIE,business,1,4-8x per year,tabloid,music,regularly,more,pensioner,family,czech republic,disco,fruit,4,female,soda,football,1,0,paper,58
+353,ARN,economy,0,1-3x per year,other,TV series,once,week,jobless,study,slovakia,jazz,dessert,3,male,tea,basketball,0,0,via travel agency,38
+354,HEL,business,more,1-3x per year,other,music,once,transit,pensioner,other,italy,jazz,soup,more,male,other,tennis,3,0,electronic,47
+355,ARN,economy,0,4-8x per year,tabloid,sports,moreInYear,2weeks,pensioner,other,france,jazz,other,2,female,water,football,0,1,paper,37
+356,BRS,economy,2,more often,berliner,movies,moreInYear,2weeks,pensioner,family,uk,jazz,other,3,male,other,tennis,1,0,via travel agency,60
+369,VIE,economy,2,4-8x per year,broadsheet,music,regularly,2weeks,other,other,czech republic,metal,dessert,0,male,coffee,hockey,0,0,electronic,67
+370,ARN,business,4,more often,other,music,regularly,2weeks,other,tourism,slovakia,other,other,4,female,tea,basketball,4,1,electronic,63
+371,FRA,first,1,more often,tabloid,music,regularly,2weeks,pensioner,tourism,slovakia,jazz,fruit,2,male,water,golf,1,1,electronic,63
+372,ARN,first,more,1-3x per year,berliner,movies,once,transit,other,other,slovakia,pop,other,1,male,water,tennis,1,0,electronic,63
+373,BRS,first,3,4-8x per year,tabloid,games,regularly,fewDays,pensioner,study,uk,metal,fruit,4,female,other,tennis,1,0,electronic,19
+374,ARN,first,2,4-8x per year,broadsheet,TV series,moreInYear,fewDays,student,business,sweden,classical,fruit,4,male,beer,basketball,2,1,other,19
+375,VAA,first,more,1-3x per year,broadsheet,sports,regularly,fewDays,other,tourism,czech republic,classical,dessert,4,female,wine,football,2,1,paper,19
+376,CGN,first,4,4-8x per year,berliner,sports,once,transit,other,tourism,czech republic,classical,dessert,1,female,wine,basketball,1,1,electronic,19
+377,CGN,economy,2,4-8x per year,broadsheet,games,moreInYear,transit,employee,other,czech republic,classical,dessert,2,male,other,golf,1,1,electronic,19
+378,VAA,first,4,1-3x per year,other,games,regularly,2weeks,other,study,finland,classical,dessert,2,male,beer,basketball,1,0,via travel agency,19
+379,VAA,economy,1,more often,tabloid,sports,moreInYear,fewDays,businessman,study,finland,classical,other,3,female,beer,hockey,2,0,other,43
+380,VIE,economy,1,1-3x per year,broadsheet,TV series,regularly,more,pensioner,study,austria,jazz,dessert,1,female,beer,tennis,2,1,via travel agency,65
+394,HEL,economy,4,1-3x per year,other,documentaries,once,fewDays,jobless,family,italy,pop,fruit,more,female,spirit,tennis,1,1,electronic,49
+395,HEL,economy,3,1-3x per year,broadsheet,sports,once,2weeks,businessman,tourism,italy,other,dessert,0,female,spirit,hockey,1,1,via travel agency,71
+396,VAA,economy,1,4-8x per year,other,sports,moreInYear,week,businessman,other,czech republic,metal,vegetarian,more,female,water,golf,3,0,via travel agency,39
+397,LHR,economy,2,4-8x per year,berliner,TV series,regularly,transit,jobless,study,other,classical,soup,more,male,tea,golf,2,0,other,20
+398,ARN,economy,3,more often,other,documentaries,regularly,week,jobless,other,slovakia,pop,soup,1,female,wine,tennis,1,0,paper,39
+399,BFG,business,2,more often,berliner,games,regularly,fewDays,businessman,tourism,czech republic,rock,soup,1,female,coffee,tennis,2,1,electronic,26
+400,LCY,business,1,1-3x per year,other,music,regularly,transit,businessman,study,poland,metal,soup,3,female,wine,hockey,0,0,via travel agency,26
+401,BTS,business,0,4-8x per year,berliner,documentaries,regularly,fewDays,businessman,other,czech republic,classical,soup,3,female,soda,hockey,1,1,paper,29
+402,KSC,economy,4,4-8x per year,berliner,games,regularly,week,employee,business,slovakia,jazz,sandwich,more,female,water,basketball,1,1,electronic,70
+403,ARN,business,1,4-8x per year,tabloid,TV series,regularly,2weeks,employee,business,france,disco,sandwich,1,male,other,football,1,0,via travel agency,41
+404,BRS,business,0,4-8x per year,other,music,regularly,2weeks,businessman,business,uk,disco,sandwich,0,female,soda,basketball,1,0,via travel agency,72
+405,VAA,business,more,more often,broadsheet,documentaries,regularly,week,pensioner,study,other,disco,sandwich,1,female,wine,hockey,2,0,via travel agency,53
+418,KSC,business,1,more often,berliner,movies,once,fewDays,employee,tourism,czech republic,jazz,sandwich,3,male,beer,basketball,1,0,other,20
+419,ARN,economy,more,1-3x per year,berliner,music,moreInYear,more,other,study,czech republic,jazz,dessert,more,male,beer,football,2,1,other,58
+420,VAA,business,0,more often,broadsheet,sports,once,fewDays,pensioner,study,czech republic,jazz,soup,4,male,coffee,tennis,1,0,paper,72
+421,BTS,business,more,more often,other,games,once,fewDays,employee,study,czech republic,jazz,sandwich,0,male,soda,football,1,0,electronic,20
+422,ARN,economy,2,more often,broadsheet,music,once,fewDays,pensioner,study,slovakia,jazz,soup,0,male,tea,tennis,1,0,via travel agency,60
+423,VAA,economy,4,more often,other,sports,regularly,fewDays,jobless,tourism,finland,jazz,soup,0,female,spirit,hockey,0,1,electronic,48
+424,LCY,economy,3,1-3x per year,other,games,once,fewDays,jobless,family,poland,jazz,other,0,female,beer,golf,2,0,via travel agency,32
+425,VAA,economy,2,1-3x per year,other,sports,regularly,fewDays,other,tourism,czech republic,jazz,fruit,0,male,water,hockey,0,0,other,69
+426,LCY,economy,2,1-3x per year,berliner,documentaries,once,fewDays,employee,other,poland,jazz,sandwich,0,male,beer,other,0,0,paper,42
+427,BRS,economy,3,1-3x per year,tabloid,movies,moreInYear,2weeks,jobless,other,uk,jazz,fruit,0,female,other,hockey,2,1,paper,59
+428,HEL,first,4,4-8x per year,broadsheet,games,regularly,fewDays,businessman,study,czech republic,disco,soup,0,male,soda,other,0,1,paper,18
+429,ARN,business,more,4-8x per year,tabloid,documentaries,regularly,more,businessman,business,slovakia,other,sandwich,0,female,other,golf,0,0,electronic,71
+430,KSC,business,0,4-8x per year,broadsheet,games,regularly,fewDays,employee,business,slovakia,jazz,soup,2,male,beer,golf,1,0,via travel agency,48
+444,VAA,business,1,1-3x per year,tabloid,sports,regularly,transit,student,family,czech republic,jazz,dessert,4,male,other,other,1,0,electronic,36
+445,VIE,economy,1,1-3x per year,broadsheet,sports,once,transit,other,study,czech republic,jazz,dessert,1,male,spirit,football,0,1,via travel agency,28
+446,LCY,business,4,4-8x per year,tabloid,documentaries,once,transit,pensioner,other,poland,jazz,soup,more,male,soda,hockey,2,1,via travel agency,28
+447,VIE,first,4,4-8x per year,tabloid,documentaries,regularly,fewDays,pensioner,study,austria,jazz,soup,2,male,tea,tennis,0,0,via travel agency,28
+448,LCY,business,3,4-8x per year,other,sports,once,week,businessman,family,poland,jazz,fruit,0,female,tea,other,1,0,via travel agency,19
+449,BRS,economy,more,more often,berliner,games,once,fewDays,jobless,study,uk,jazz,dessert,0,male,soda,basketball,1,1,via travel agency,20
+450,HEL,economy,0,more often,tabloid,documentaries,moreInYear,week,jobless,other,italy,pop,other,more,female,other,hockey,0,0,via travel agency,20
+451,HEL,economy,more,4-8x per year,tabloid,documentaries,regularly,2weeks,jobless,family,italy,jazz,fruit,0,female,beer,basketball,1,0,via travel agency,20
+452,FRA,economy,4,more often,tabloid,movies,regularly,more,jobless,family,germany,metal,other,2,female,beer,basketball,2,1,paper,20
+453,ARN,economy,1,1-3x per year,tabloid,music,once,week,jobless,family,slovakia,pop,fruit,4,male,tea,hockey,1,1,via travel agency,20
+454,LCY,economy,1,4-8x per year,other,documentaries,moreInYear,week,jobless,tourism,austria,metal,fruit,more,male,other,golf,2,1,other,20
+455,VIE,business,1,1-3x per year,other,sports,once,transit,employee,family,austria,other,dessert,3,female,wine,tennis,1,1,via travel agency,75
+456,VIE,business,0,more often,berliner,music,regularly,fewDays,pensioner,other,austria,classical,dessert,0,female,tea,tennis,2,1,other,75
+457,VIE,first,2,4-8x per year,other,music,once,more,employee,business,austria,other,dessert,4,female,soda,other,0,0,paper,75
+458,VIE,first,1,4-8x per year,berliner,music,once,fewDays,pensioner,family,czech republic,other,dessert,2,female,spirit,basketball,1,0,via travel agency,34
+459,BTS,economy,0,1-3x per year,berliner,TV series,regularly,fewDays,pensioner,study,czech republic,jazz,other,3,female,other,golf,0,0,electronic,69
+460,BTS,business,0,more often,tabloid,music,regularly,transit,pensioner,study,czech republic,metal,dessert,4,male,spirit,basketball,2,1,electronic,45
+461,BTS,economy,more,4-8x per year,broadsheet,documentaries,moreInYear,fewDays,other,tourism,czech republic,metal,fruit,0,female,other,basketball,0,0,electronic,30
+462,CGN,business,2,more often,other,TV series,regularly,more,employee,business,czech republic,metal,fruit,3,female,soda,hockey,2,1,electronic,63
+463,FRA,economy,0,1-3x per year,tabloid,documentaries,moreInYear,week,jobless,study,germany,classical,other,3,female,beer,tennis,1,1,electronic,25
+464,VAA,economy,1,1-3x per year,berliner,sports,once,more,jobless,family,finland,rock,sandwich,0,male,beer,basketball,1,0,electronic,29
+465,ARN,economy,0,more often,berliner,TV series,moreInYear,fewDays,jobless,other,sweden,pop,soup,more,female,soda,other,2,0,electronic,65
+466,VIE,economy,4,more often,tabloid,movies,regularly,fewDays,jobless,tourism,czech republic,jazz,dessert,more,female,spirit,tennis,0,0,electronic,24
+467,LHR,economy,0,4-8x per year,tabloid,TV series,once,2weeks,jobless,tourism,other,disco,other,0,female,tea,hockey,3,0,other,27
+468,VIE,economy,1,1-3x per year,berliner,games,moreInYear,week,jobless,tourism,czech republic,other,sandwich,more,male,coffee,other,5,1,other,37
+481,LHR,economy,3,1-3x per year,broadsheet,documentaries,once,fewDays,jobless,family,other,metal,sandwich,2,male,soda,other,1,1,electronic,70
+482,VAA,economy,1,more often,tabloid,documentaries,moreInYear,fewDays,pensioner,family,czech republic,metal,sandwich,0,male,tea,golf,1,0,electronic,40
+483,BFG,business,more,1-3x per year,tabloid,games,regularly,fewDays,pensioner,other,czech republic,classical,sandwich,3,male,other,football,0,1,electronic,40
+484,ARN,economy,more,4-8x per year,other,sports,once,fewDays,jobless,other,france,disco,soup,2,male,soda,football,2,0,electronic,40
+485,BRS,economy,2,1-3x per year,tabloid,TV series,regularly,fewDays,pensioner,tourism,uk,metal,fruit,4,male,other,other,1,0,electronic,40
+486,LHR,business,3,1-3x per year,broadsheet,sports,regularly,fewDays,employee,other,other,metal,fruit,more,male,wine,tennis,2,0,electronic,40
+487,ARN,business,4,more often,berliner,sports,moreInYear,fewDays,other,business,sweden,rock,soup,0,female,soda,football,1,1,electronic,40
+488,LHR,economy,0,more often,broadsheet,movies,once,more,jobless,family,other,metal,soup,more,female,beer,other,2,0,electronic,28
+489,ARN,first,2,4-8x per year,berliner,sports,regularly,more,pensioner,tourism,slovakia,disco,fruit,more,female,water,basketball,4,1,electronic,57
+490,BRS,business,3,4-8x per year,other,documentaries,once,week,businessman,other,uk,classical,dessert,4,male,tea,hockey,1,1,paper,75
+491,BRS,first,1,4-8x per year,other,movies,once,transit,student,business,uk,other,fruit,1,male,tea,other,1,1,other,72
+492,ARN,economy,more,more often,broadsheet,documentaries,moreInYear,more,other,family,slovakia,disco,sandwich,4,male,coffee,other,1,0,other,55
+493,BFG,economy,0,more often,tabloid,documentaries,once,2weeks,jobless,tourism,czech republic,classical,soup,more,male,beer,golf,2,0,electronic,69
+506,LHR,business,4,1-3x per year,berliner,games,once,transit,student,tourism,other,classical,sandwich,0,female,beer,golf,2,0,other,60
+507,BRS,economy,0,more often,tabloid,music,moreInYear,fewDays,jobless,tourism,uk,other,sandwich,3,male,other,other,0,1,paper,60
+508,KSC,business,1,1-3x per year,broadsheet,games,once,week,pensioner,tourism,slovakia,other,sandwich,4,male,wine,basketball,1,0,via travel agency,60
+509,CGN,economy,4,4-8x per year,berliner,TV series,once,transit,student,family,czech republic,other,sandwich,2,female,coffee,other,1,0,other,60
+510,ARN,first,more,4-8x per year,broadsheet,sports,regularly,2weeks,pensioner,study,france,other,sandwich,2,male,wine,other,1,0,via travel agency,38
+511,FRA,business,more,more often,broadsheet,music,once,fewDays,employee,study,czech republic,other,sandwich,3,female,wine,football,1,1,via travel agency,20
+512,ARN,economy,2,more often,tabloid,TV series,once,week,pensioner,study,slovakia,jazz,sandwich,1,male,tea,hockey,2,1,paper,20
+513,CGN,economy,4,1-3x per year,tabloid,games,regularly,week,jobless,study,czech republic,disco,sandwich,2,male,water,hockey,1,1,electronic,20
+514,BFG,business,more,more often,other,sports,moreInYear,transit,businessman,study,czech republic,other,soup,4,male,tea,basketball,1,1,via travel agency,20
+515,KSC,economy,0,more often,berliner,movies,once,week,other,study,slovakia,disco,fruit,0,male,water,golf,1,0,electronic,65
+516,CGN,economy,4,more often,berliner,sports,moreInYear,week,employee,study,czech republic,disco,dessert,3,male,wine,other,1,1,via travel agency,72
+517,VIE,economy,3,1-3x per year,tabloid,TV series,moreInYear,more,other,family,austria,disco,other,0,male,beer,tennis,3,1,paper,33
+530,KSC,economy,2,1-3x per year,other,sports,regularly,more,businessman,other,slovakia,jazz,soup,0,male,other,football,1,1,other,60
+531,BRS,first,4,1-3x per year,other,sports,once,more,employee,other,uk,jazz,sandwich,0,female,wine,basketball,1,1,paper,58
+532,VAA,business,2,1-3x per year,berliner,sports,once,more,pensioner,other,czech republic,classical,sandwich,0,female,other,tennis,1,1,paper,59
+533,ARN,economy,4,4-8x per year,other,music,regularly,transit,jobless,other,slovakia,other,sandwich,0,female,water,football,1,1,electronic,59
+534,KSC,economy,1,more often,berliner,documentaries,once,2weeks,jobless,other,slovakia,jazz,dessert,3,male,coffee,hockey,0,1,electronic,59
+535,FRA,economy,1,4-8x per year,tabloid,music,once,transit,employee,other,germany,jazz,fruit,4,male,water,hockey,1,1,electronic,59
+536,FRA,economy,1,1-3x per year,berliner,music,regularly,2weeks,jobless,other,germany,jazz,fruit,4,male,beer,basketball,2,0,electronic,18
+537,VIE,economy,4,more often,broadsheet,movies,once,transit,businessman,study,austria,jazz,fruit,4,female,soda,basketball,1,0,electronic,18
+538,BFG,business,2,1-3x per year,berliner,sports,once,fewDays,pensioner,study,czech republic,jazz,fruit,4,female,water,basketball,1,1,electronic,18
+539,ARN,business,1,4-8x per year,other,games,once,more,student,study,france,jazz,fruit,0,male,water,basketball,2,0,other,18
+540,BTS,first,2,4-8x per year,berliner,games,regularly,week,student,study,czech republic,other,sandwich,2,female,water,basketball,2,0,electronic,18
+541,FRA,economy,1,4-8x per year,berliner,music,moreInYear,more,pensioner,study,germany,disco,fruit,4,female,beer,basketball,1,1,via travel agency,18
+542,VAA,business,more,4-8x per year,berliner,games,regularly,week,pensioner,study,czech republic,pop,soup,3,male,tea,basketball,1,1,paper,20
+556,ARN,economy,3,4-8x per year,broadsheet,documentaries,regularly,2weeks,jobless,tourism,sweden,other,soup,more,female,wine,other,0,0,via travel agency,55
+557,LCY,business,4,4-8x per year,berliner,music,moreInYear,more,other,family,poland,other,soup,0,male,coffee,basketball,1,0,electronic,55
+558,FRA,economy,more,1-3x per year,berliner,sports,once,week,businessman,business,germany,other,other,2,female,beer,tennis,1,1,other,55
+559,ARN,first,2,4-8x per year,broadsheet,TV series,regularly,2weeks,businessman,business,slovakia,pop,sandwich,3,female,coffee,other,1,1,via travel agency,55
+560,KSC,business,3,4-8x per year,tabloid,movies,once,week,student,family,slovakia,pop,sandwich,3,female,tea,football,1,0,electronic,36
+561,VIE,business,2,4-8x per year,tabloid,music,moreInYear,2weeks,employee,business,slovakia,disco,sandwich,more,female,water,basketball,3,0,paper,47
+562,KSC,economy,1,4-8x per year,berliner,documentaries,once,2weeks,employee,other,slovakia,classical,sandwich,3,female,tea,tennis,2,1,paper,44
+563,VIE,business,3,4-8x per year,tabloid,movies,once,2weeks,businessman,tourism,austria,disco,sandwich,0,female,beer,other,1,0,paper,49
+564,ARN,first,3,4-8x per year,tabloid,sports,regularly,2weeks,student,study,slovakia,other,sandwich,1,female,spirit,basketball,2,1,via travel agency,22
+565,VIE,business,2,4-8x per year,tabloid,TV series,moreInYear,transit,student,family,austria,jazz,sandwich,2,female,soda,tennis,0,0,electronic,48
+566,KSC,economy,more,4-8x per year,broadsheet,sports,moreInYear,2weeks,employee,family,slovakia,rock,vegetarian,0,female,beer,other,1,0,other,37
+567,VIE,economy,more,4-8x per year,other,sports,regularly,more,other,other,austria,classical,sandwich,0,female,spirit,football,1,1,via travel agency,59
+580,ARN,economy,4,more often,broadsheet,games,regularly,transit,jobless,study,sweden,metal,soup,0,male,water,basketball,2,1,paper,18
+581,BRS,first,1,4-8x per year,other,documentaries,regularly,fewDays,employee,study,uk,classical,dessert,0,male,water,hockey,2,1,via travel agency,18
+582,VAA,economy,2,4-8x per year,tabloid,music,regularly,fewDays,pensioner,tourism,finland,pop,vegetarian,0,male,water,football,1,0,other,18
+583,VAA,first,2,more often,broadsheet,sports,regularly,fewDays,student,study,finland,jazz,fruit,0,male,water,other,1,1,paper,18
+584,ARN,economy,1,more often,berliner,games,once,transit,businessman,other,italy,jazz,other,0,male,spirit,tennis,2,1,other,35
+585,ARN,economy,0,4-8x per year,tabloid,sports,regularly,transit,other,family,sweden,jazz,sandwich,0,male,wine,tennis,1,1,via travel agency,42
+586,FRA,economy,more,1-3x per year,berliner,games,once,more,jobless,study,germany,jazz,fruit,0,male,other,hockey,1,0,electronic,18
+587,ARN,business,0,4-8x per year,broadsheet,sports,regularly,2weeks,pensioner,family,france,disco,other,0,male,soda,football,1,0,other,63
+588,BRS,economy,2,more often,tabloid,movies,moreInYear,transit,other,study,uk,other,dessert,0,male,tea,other,0,0,other,63
+589,HEL,economy,3,more often,other,music,moreInYear,2weeks,businessman,other,italy,other,fruit,0,female,tea,other,2,1,paper,63
+590,FRA,economy,more,1-3x per year,broadsheet,movies,moreInYear,transit,jobless,family,poland,other,sandwich,4,female,beer,football,1,1,paper,63
+591,KSC,economy,0,more often,other,music,regularly,2weeks,pensioner,business,poland,other,fruit,0,male,spirit,tennis,2,1,paper,63
+592,ARN,business,0,more often,berliner,TV series,once,fewDays,other,other,poland,other,fruit,0,female,soda,tennis,1,1,electronic,63
+469,FRA,economy,2,4-8x per year,tabloid,music,moreInYear,week,jobless,tourism,germany,disco,sandwich,3,male,beer,basketball,0,0,paper,62
+470,ARN,first,4,4-8x per year,berliner,TV series,moreInYear,transit,pensioner,tourism,france,disco,vegetarian,4,female,coffee,basketball,1,1,electronic,71
+471,ARN,economy,0,more often,broadsheet,games,regularly,more,employee,tourism,sweden,disco,soup,1,male,soda,football,0,1,paper,73
+472,VAA,business,4,1-3x per year,berliner,games,regularly,week,businessman,tourism,finland,disco,vegetarian,2,male,tea,tennis,2,0,via travel agency,75
+473,BRS,first,0,1-3x per year,other,TV series,regularly,more,pensioner,family,uk,disco,sandwich,more,female,water,basketball,1,0,electronic,75
+474,LCY,economy,0,more often,broadsheet,documentaries,regularly,transit,jobless,other,czech republic,disco,other,4,male,spirit,hockey,3,1,via travel agency,75
+475,LCY,economy,2,4-8x per year,other,documentaries,once,2weeks,jobless,tourism,other,metal,other,1,female,coffee,basketball,1,1,electronic,26
+476,LCY,economy,more,1-3x per year,berliner,movies,moreInYear,fewDays,jobless,family,czech republic,metal,other,0,male,coffee,hockey,2,1,electronic,26
+477,LCY,economy,4,more often,broadsheet,TV series,regularly,2weeks,jobless,study,czech republic,metal,other,0,male,coffee,hockey,1,1,electronic,26
+478,LCY,economy,2,4-8x per year,other,TV series,once,fewDays,jobless,study,uk,metal,other,0,female,tea,tennis,1,0,other,26
+479,LHR,economy,4,more often,broadsheet,sports,moreInYear,fewDays,jobless,business,other,metal,sandwich,0,male,coffee,football,2,1,via travel agency,26
+480,VAA,economy,more,more often,tabloid,sports,once,fewDays,jobless,other,czech republic,metal,sandwich,1,male,coffee,hockey,1,1,via travel agency,29
+494,CGN,first,1,more often,tabloid,movies,moreInYear,transit,pensioner,business,czech republic,metal,soup,2,male,wine,golf,1,0,paper,26
+495,HEL,first,4,4-8x per year,tabloid,movies,once,week,pensioner,business,italy,disco,soup,4,male,beer,basketball,1,0,electronic,62
+496,KSC,first,4,4-8x per year,tabloid,TV series,once,transit,pensioner,business,slovakia,jazz,soup,3,male,water,other,0,1,via travel agency,58
+497,FRA,business,1,1-3x per year,berliner,games,regularly,fewDays,businessman,business,germany,jazz,soup,4,male,beer,hockey,1,0,electronic,44
+498,ARN,economy,0,more often,berliner,TV series,moreInYear,2weeks,pensioner,business,sweden,jazz,soup,1,female,beer,hockey,2,0,via travel agency,38
+499,ARN,economy,4,4-8x per year,berliner,sports,regularly,transit,jobless,family,france,jazz,vegetarian,4,male,tea,hockey,2,0,other,57
+500,ARN,economy,1,4-8x per year,berliner,music,moreInYear,fewDays,employee,family,france,jazz,vegetarian,4,male,beer,hockey,3,0,other,63
+501,BFG,business,2,1-3x per year,other,documentaries,moreInYear,fewDays,other,family,czech republic,jazz,vegetarian,4,male,beer,hockey,1,1,via travel agency,60
+502,VAA,business,3,more often,tabloid,sports,regularly,2weeks,other,other,finland,classical,vegetarian,4,female,beer,hockey,1,0,via travel agency,60
+503,KSC,business,3,more often,other,documentaries,regularly,2weeks,employee,business,slovakia,other,vegetarian,4,female,beer,hockey,1,0,other,60
+504,VAA,business,1,more often,berliner,sports,once,more,pensioner,business,finland,jazz,sandwich,0,female,beer,hockey,1,1,electronic,60
+505,CGN,business,0,4-8x per year,berliner,music,once,more,pensioner,study,czech republic,other,sandwich,1,female,beer,hockey,1,1,electronic,60
+518,VAA,economy,0,1-3x per year,broadsheet,sports,once,fewDays,pensioner,family,czech republic,disco,other,3,male,wine,basketball,1,0,electronic,61
+519,VAA,first,3,4-8x per year,tabloid,sports,regularly,transit,employee,tourism,czech republic,disco,dessert,more,female,water,tennis,1,1,paper,31
+520,VAA,first,1,1-3x per year,other,sports,moreInYear,week,student,business,czech republic,disco,vegetarian,2,female,coffee,hockey,2,0,other,31
+521,VAA,economy,1,4-8x per year,berliner,sports,once,transit,other,business,finland,disco,vegetarian,1,female,beer,hockey,1,1,electronic,31
+522,VAA,business,0,4-8x per year,broadsheet,sports,regularly,2weeks,pensioner,business,czech republic,disco,soup,4,male,soda,other,1,0,via travel agency,31
+523,VAA,first,4,1-3x per year,broadsheet,sports,once,transit,pensioner,business,sweden,other,other,0,female,coffee,hockey,2,0,electronic,31
+524,VAA,economy,1,4-8x per year,other,documentaries,regularly,more,jobless,family,czech republic,disco,soup,0,male,other,basketball,1,1,paper,31
+525,VAA,business,3,1-3x per year,broadsheet,sports,regularly,more,student,study,austria,jazz,soup,1,female,beer,hockey,2,1,other,26
+526,VAA,business,3,more often,broadsheet,games,regularly,more,student,other,czech republic,disco,soup,4,male,beer,basketball,0,0,paper,31
+527,VAA,economy,4,1-3x per year,broadsheet,sports,moreInYear,more,employee,tourism,slovakia,disco,soup,2,female,soda,hockey,1,1,electronic,36
+528,VAA,economy,0,more often,tabloid,sports,once,week,businessman,family,slovakia,disco,soup,0,female,wine,hockey,1,1,via travel agency,72
+529,VAA,economy,1,1-3x per year,berliner,sports,regularly,more,pensioner,other,slovakia,jazz,soup,0,male,soda,hockey,1,1,paper,51
+543,VAA,first,2,more often,berliner,documentaries,once,2weeks,pensioner,study,finland,jazz,vegetarian,0,male,other,other,1,0,other,20
+544,HEL,business,1,4-8x per year,other,sports,once,fewDays,student,family,italy,jazz,vegetarian,0,female,wine,golf,2,0,other,32
+545,LHR,business,4,more often,broadsheet,TV series,moreInYear,week,other,family,other,disco,vegetarian,0,male,water,tennis,2,0,via travel agency,65
+546,LHR,economy,3,4-8x per year,other,games,regularly,week,businessman,family,other,disco,sandwich,1,female,beer,basketball,1,0,via travel agency,65
+547,ARN,economy,1,4-8x per year,broadsheet,music,regularly,more,pensioner,family,sweden,disco,other,4,female,water,hockey,1,1,other,74
+548,BTS,business,4,1-3x per year,other,sports,regularly,more,other,family,czech republic,disco,sandwich,more,female,tea,basketball,0,1,electronic,35
+549,BRS,economy,0,1-3x per year,berliner,documentaries,moreInYear,more,pensioner,family,uk,disco,sandwich,3,male,wine,football,0,1,paper,71
+550,LHR,first,more,4-8x per year,tabloid,sports,regularly,fewDays,businessman,study,other,disco,sandwich,3,male,water,other,0,0,paper,26
+551,LHR,economy,4,4-8x per year,other,documentaries,once,week,jobless,business,other,rock,sandwich,more,male,wine,football,0,0,electronic,63
+552,ARN,economy,3,more often,berliner,documentaries,moreInYear,more,employee,study,slovakia,metal,soup,3,female,other,hockey,1,0,paper,56
+553,BRS,economy,1,more often,other,TV series,moreInYear,week,jobless,other,uk,other,soup,4,female,soda,football,2,1,paper,56
+554,FRA,first,4,more often,berliner,movies,moreInYear,transit,other,business,germany,other,soup,2,female,wine,golf,2,0,paper,56
+555,BRS,business,2,4-8x per year,berliner,games,once,transit,businessman,tourism,uk,other,soup,more,female,spirit,tennis,1,0,other,32
+568,VAA,economy,4,1-3x per year,berliner,sports,moreInYear,more,pensioner,tourism,czech republic,jazz,sandwich,3,male,spirit,tennis,1,0,via travel agency,56
+569,KSC,economy,2,4-8x per year,other,documentaries,moreInYear,more,jobless,family,slovakia,disco,sandwich,2,female,wine,other,1,0,electronic,56
+570,BTS,economy,2,4-8x per year,berliner,TV series,regularly,week,businessman,other,czech republic,classical,sandwich,1,male,soda,football,2,1,via travel agency,51
+571,VIE,economy,1,more often,other,documentaries,once,2weeks,jobless,business,austria,classical,sandwich,1,male,other,tennis,2,1,electronic,33
+572,VIE,business,1,4-8x per year,berliner,games,moreInYear,more,employee,study,czech republic,other,soup,4,male,coffee,basketball,2,0,via travel agency,22
+573,KSC,business,2,1-3x per year,other,TV series,once,transit,pensioner,study,slovakia,rock,soup,2,female,coffee,basketball,1,0,via travel agency,22
+574,HEL,first,0,1-3x per year,broadsheet,documentaries,moreInYear,2weeks,businessman,tourism,czech republic,other,soup,1,female,coffee,basketball,1,1,paper,22
+575,ARN,first,0,more often,other,games,regularly,fewDays,student,tourism,czech republic,disco,soup,3,male,beer,football,2,1,via travel agency,59
+576,BFG,business,2,1-3x per year,other,documentaries,regularly,more,businessman,other,czech republic,other,soup,more,female,beer,golf,2,1,electronic,56
+577,LCY,economy,4,4-8x per year,other,documentaries,regularly,2weeks,other,family,czech republic,other,soup,0,male,coffee,basketball,2,0,paper,40
+578,ARN,first,more,4-8x per year,tabloid,TV series,once,transit,other,study,czech republic,metal,soup,0,male,coffee,football,2,0,via travel agency,70
+579,BTS,first,more,1-3x per year,other,games,regularly,transit,other,other,czech republic,jazz,soup,0,male,water,hockey,1,0,via travel agency,51
+593,LCY,business,0,more often,tabloid,games,moreInYear,2weeks,student,business,poland,other,other,1,male,other,hockey,2,0,electronic,63
+594,LCY,economy,more,4-8x per year,other,TV series,once,2weeks,other,tourism,poland,disco,dessert,2,male,wine,golf,4,1,electronic,63
+595,LCY,economy,3,4-8x per year,other,movies,regularly,transit,jobless,business,poland,disco,soup,3,male,coffee,other,1,0,electronic,63
+596,VAA,business,4,more often,tabloid,music,once,transit,student,business,poland,disco,fruit,2,male,other,tennis,1,0,electronic,33
+597,ARN,first,4,1-3x per year,broadsheet,documentaries,regularly,transit,pensioner,business,poland,metal,fruit,3,male,soda,football,1,0,electronic,63
+598,BTS,first,1,more often,tabloid,movies,regularly,fewDays,other,business,poland,metal,fruit,2,male,soda,basketball,2,0,electronic,47
+599,BTS,economy,3,4-8x per year,tabloid,movies,once,week,student,business,germany,metal,dessert,0,female,soda,golf,1,1,electronic,43
+600,BTS,economy,4,more often,other,TV series,moreInYear,2weeks,jobless,business,czech republic,metal,soup,1,male,spirit,hockey,0,1,electronic,31
+601,LHR,business,2,4-8x per year,broadsheet,sports,regularly,2weeks,pensioner,study,other,pop,soup,4,male,tea,tennis,2,0,electronic,21
+602,CGN,first,4,4-8x per year,broadsheet,games,once,week,employee,business,czech republic,pop,soup,1,female,coffee,basketball,1,1,electronic,57
+603,FRA,economy,1,more often,tabloid,music,moreInYear,2weeks,jobless,study,germany,classical,soup,more,male,beer,tennis,1,0,electronic,54
+604,KSC,business,more,4-8x per year,other,sports,regularly,more,businessman,tourism,slovakia,metal,sandwich,4,female,tea,tennis,1,0,via travel agency,37
+605,KSC,first,3,more often,berliner,TV series,once,transit,pensioner,tourism,slovakia,jazz,vegetarian,0,female,soda,hockey,1,0,paper,45
+802,LHR,business,2,more often,broadsheet,music,moreInYear,more,businessman,business,other,disco,sandwich,1,female,wine,football,1,0,electronic,48
+803,ARN,first,0,4-8x per year,berliner,documentaries,moreInYear,more,student,business,slovakia,other,other,1,female,water,basketball,1,1,other,69
+804,VAA,first,1,4-8x per year,tabloid,sports,regularly,more,other,business,czech republic,other,sandwich,1,female,beer,golf,1,1,other,31
+805,FRA,business,2,more often,other,documentaries,once,more,pensioner,family,germany,disco,fruit,1,female,water,basketball,2,0,electronic,31
+806,LCY,business,4,1-3x per year,berliner,TV series,regularly,more,employee,family,poland,classical,fruit,1,male,tea,other,2,0,other,31
+807,BFG,business,0,1-3x per year,tabloid,TV series,moreInYear,fewDays,businessman,family,czech republic,disco,soup,1,male,wine,tennis,2,1,electronic,31
+808,VAA,economy,0,more often,berliner,sports,once,transit,employee,tourism,czech republic,other,other,1,male,water,other,1,1,via travel agency,31
+809,HEL,business,more,1-3x per year,broadsheet,sports,moreInYear,transit,businessman,other,italy,jazz,soup,4,male,wine,tennis,1,1,via travel agency,31
+810,ARN,economy,1,more often,berliner,games,moreInYear,2weeks,businessman,business,france,classical,soup,4,male,other,other,2,0,via travel agency,52
+811,BRS,economy,0,1-3x per year,other,music,once,2weeks,employee,study,uk,pop,soup,more,male,soda,other,2,0,via travel agency,20
+812,BRS,economy,3,4-8x per year,broadsheet,TV series,regularly,2weeks,jobless,study,uk,pop,soup,3,female,wine,football,2,1,via travel agency,24
+813,HEL,economy,1,1-3x per year,tabloid,games,regularly,2weeks,employee,family,italy,pop,soup,1,male,spirit,golf,2,1,via travel agency,61
+826,CGN,economy,3,4-8x per year,tabloid,sports,moreInYear,transit,employee,business,czech republic,pop,sandwich,4,female,water,tennis,0,1,electronic,71
+827,VIE,economy,1,1-3x per year,broadsheet,TV series,regularly,2weeks,other,business,austria,other,fruit,more,female,other,other,2,0,electronic,71
+828,LHR,economy,3,1-3x per year,tabloid,sports,moreInYear,more,pensioner,business,other,metal,sandwich,0,female,wine,basketball,0,0,via travel agency,71
+829,VIE,economy,more,1-3x per year,tabloid,sports,once,fewDays,student,business,czech republic,classical,vegetarian,more,female,wine,golf,0,1,electronic,71
+830,KSC,economy,2,more often,broadsheet,movies,once,week,businessman,business,slovakia,pop,soup,3,male,spirit,football,2,0,via travel agency,71
+831,ARN,economy,1,1-3x per year,berliner,sports,moreInYear,more,jobless,business,sweden,rock,other,0,female,wine,other,1,1,via travel agency,71
+832,HEL,economy,more,1-3x per year,broadsheet,documentaries,regularly,transit,student,business,italy,metal,dessert,1,male,water,other,1,0,via travel agency,71
+833,BFG,economy,4,1-3x per year,broadsheet,movies,moreInYear,2weeks,employee,business,czech republic,classical,soup,2,female,beer,basketball,2,1,electronic,71
+834,CGN,economy,more,more often,other,documentaries,once,more,student,business,sweden,jazz,fruit,more,male,wine,other,0,0,electronic,71
+835,CGN,economy,more,4-8x per year,tabloid,documentaries,regularly,week,other,business,slovakia,disco,other,4,male,water,other,1,0,electronic,38
+836,CGN,economy,3,more often,other,movies,regularly,week,pensioner,business,sweden,disco,other,1,male,other,basketball,0,1,electronic,74
+837,CGN,economy,1,more often,tabloid,music,moreInYear,transit,pensioner,study,slovakia,disco,other,more,male,spirit,basketball,0,0,electronic,22
+606,BRS,business,2,1-3x per year,berliner,movies,moreInYear,2weeks,other,family,uk,classical,sandwich,2,female,tea,other,2,1,electronic,37
+607,KSC,business,more,1-3x per year,tabloid,games,regularly,fewDays,pensioner,family,italy,classical,vegetarian,0,female,beer,basketball,3,1,electronic,63
+608,FRA,economy,4,4-8x per year,other,music,once,fewDays,employee,tourism,italy,classical,other,4,female,beer,golf,1,0,electronic,63
+609,ARN,business,2,4-8x per year,broadsheet,documentaries,moreInYear,fewDays,employee,family,sweden,classical,dessert,more,female,beer,golf,2,1,electronic,63
+610,BRS,economy,4,more often,berliner,movies,once,more,student,family,uk,classical,dessert,4,male,coffee,basketball,2,0,electronic,63
+611,ARN,economy,1,more often,tabloid,music,once,more,employee,other,slovakia,disco,other,3,female,wine,other,1,0,electronic,24
+612,LCY,economy,1,more often,other,games,moreInYear,week,jobless,tourism,poland,disco,soup,3,male,water,football,0,1,other,55
+613,ARN,first,2,more often,berliner,games,moreInYear,2weeks,other,tourism,slovakia,metal,soup,4,male,beer,hockey,2,0,via travel agency,50
+614,ARN,business,3,4-8x per year,tabloid,sports,moreInYear,2weeks,other,other,slovakia,other,fruit,more,male,wine,hockey,1,0,via travel agency,24
+615,ARN,economy,0,1-3x per year,other,games,moreInYear,transit,jobless,study,finland,jazz,dessert,more,male,wine,other,2,0,via travel agency,21
+616,ARN,business,4,more often,broadsheet,games,moreInYear,2weeks,employee,business,czech republic,metal,other,2,male,water,golf,0,0,via travel agency,55
+617,HEL,economy,more,more often,tabloid,music,moreInYear,week,jobless,business,italy,metal,fruit,0,male,other,hockey,2,1,via travel agency,30
+618,ARN,economy,more,more often,other,movies,moreInYear,more,employee,business,sweden,metal,other,2,male,tea,tennis,1,1,via travel agency,63
+619,BFG,economy,3,1-3x per year,other,TV series,regularly,fewDays,other,tourism,czech republic,classical,fruit,3,male,beer,football,2,0,via travel agency,62
+620,KSC,first,3,4-8x per year,tabloid,sports,moreInYear,fewDays,pensioner,tourism,slovakia,rock,fruit,2,male,wine,tennis,4,1,via travel agency,31
+621,VAA,business,0,1-3x per year,broadsheet,sports,regularly,more,other,tourism,finland,pop,dessert,more,female,water,hockey,1,0,via travel agency,31
+622,VIE,economy,more,4-8x per year,tabloid,games,once,transit,pensioner,tourism,czech republic,metal,dessert,0,male,coffee,basketball,1,0,electronic,66
+623,ARN,economy,2,4-8x per year,other,documentaries,moreInYear,transit,other,business,france,metal,dessert,0,male,beer,other,2,1,paper,28
+624,ARN,first,0,4-8x per year,tabloid,games,once,transit,student,study,slovakia,pop,soup,0,male,coffee,hockey,3,0,electronic,28
+625,VAA,first,more,more often,broadsheet,sports,regularly,transit,businessman,family,czech republic,other,fruit,0,male,spirit,golf,1,1,electronic,28
+626,LCY,economy,4,1-3x per year,broadsheet,games,once,transit,jobless,study,poland,jazz,fruit,0,female,tea,basketball,1,1,electronic,28
+627,BRS,first,3,1-3x per year,berliner,documentaries,once,transit,student,family,uk,jazz,fruit,0,female,soda,golf,0,0,electronic,28
+628,VIE,economy,1,4-8x per year,other,music,moreInYear,transit,jobless,study,austria,jazz,dessert,0,female,spirit,football,1,0,electronic,73
+629,LCY,first,2,more often,other,music,moreInYear,transit,student,business,poland,jazz,soup,1,female,coffee,golf,2,1,electronic,48
+630,ARN,first,3,4-8x per year,tabloid,movies,regularly,more,other,study,slovakia,jazz,soup,3,female,soda,basketball,2,1,electronic,26
+631,BTS,business,2,more often,broadsheet,movies,moreInYear,transit,employee,study,czech republic,jazz,other,2,male,water,tennis,2,1,electronic,74
+632,BFG,business,1,more often,other,games,regularly,fewDays,student,business,czech republic,jazz,other,4,male,wine,football,2,1,electronic,53
+633,LCY,business,0,more often,berliner,TV series,moreInYear,fewDays,pensioner,tourism,poland,jazz,other,0,female,wine,tennis,3,1,electronic,42
+634,VIE,economy,4,4-8x per year,tabloid,movies,regularly,more,jobless,other,austria,jazz,other,4,male,soda,other,1,1,electronic,46
+635,FRA,first,1,4-8x per year,broadsheet,movies,once,more,pensioner,business,germany,jazz,other,2,female,wine,other,1,1,electronic,46
+636,ARN,first,0,1-3x per year,broadsheet,sports,moreInYear,week,pensioner,other,france,jazz,other,more,male,coffee,basketball,1,0,electronic,46
+637,ARN,first,more,more often,broadsheet,music,moreInYear,fewDays,pensioner,study,slovakia,jazz,other,4,male,coffee,basketball,1,1,electronic,24
+638,BRS,economy,2,4-8x per year,tabloid,movies,moreInYear,transit,pensioner,study,uk,jazz,other,1,male,wine,other,1,1,electronic,56
+639,VIE,business,2,4-8x per year,tabloid,documentaries,moreInYear,fewDays,pensioner,other,czech republic,jazz,other,4,male,beer,football,1,0,other,74
+640,BRS,first,3,1-3x per year,tabloid,sports,moreInYear,2weeks,student,other,uk,jazz,other,2,male,soda,basketball,1,1,via travel agency,26
+641,BTS,economy,3,1-3x per year,other,games,once,transit,other,other,other,metal,soup,0,male,tea,golf,1,0,via travel agency,50
+642,BTS,economy,3,1-3x per year,broadsheet,TV series,once,transit,businessman,other,other,disco,soup,more,female,coffee,tennis,1,0,via travel agency,73
+643,BTS,economy,0,1-3x per year,tabloid,TV series,regularly,fewDays,student,other,other,classical,fruit,2,male,other,other,3,1,electronic,39
+644,VIE,economy,4,1-3x per year,berliner,games,once,more,employee,other,other,disco,dessert,4,male,other,football,1,0,other,52
+645,CGN,business,more,1-3x per year,berliner,games,once,transit,other,other,other,other,other,3,male,other,tennis,2,0,other,68
+646,ARN,economy,0,1-3x per year,berliner,sports,regularly,fewDays,employee,other,other,pop,fruit,more,female,coffee,hockey,2,1,other,36
+647,LHR,first,3,1-3x per year,broadsheet,TV series,regularly,week,businessman,tourism,other,metal,other,4,female,coffee,football,1,0,other,24
+648,BRS,economy,4,more often,tabloid,documentaries,once,week,student,business,other,jazz,fruit,3,male,beer,golf,1,0,paper,32
+649,ARN,business,0,more often,broadsheet,documentaries,moreInYear,fewDays,student,study,other,metal,fruit,4,male,water,basketball,1,1,electronic,67
+650,FRA,first,4,4-8x per year,other,movies,once,week,other,study,czech republic,jazz,dessert,2,male,soda,other,3,1,other,66
+651,VAA,first,2,4-8x per year,berliner,sports,moreInYear,more,employee,study,czech republic,other,dessert,0,female,water,hockey,1,0,electronic,20
+652,ARN,first,2,more often,other,TV series,regularly,more,pensioner,business,czech republic,jazz,dessert,more,male,spirit,tennis,2,0,via travel agency,41
+653,VIE,business,0,4-8x per year,other,games,once,more,businessman,study,austria,jazz,dessert,more,male,soda,other,1,1,other,19
+654,VAA,economy,0,4-8x per year,berliner,sports,once,transit,other,family,finland,jazz,other,0,male,spirit,basketball,0,0,other,49
+655,LHR,first,more,more often,berliner,documentaries,once,2weeks,employee,family,other,jazz,dessert,0,female,other,basketball,1,0,other,53
+656,KSC,first,1,4-8x per year,berliner,games,moreInYear,more,pensioner,study,slovakia,jazz,fruit,0,female,water,football,1,0,via travel agency,29
+657,BRS,business,4,4-8x per year,berliner,games,regularly,transit,employee,business,uk,jazz,fruit,more,male,wine,tennis,1,1,via travel agency,33
+658,HEL,first,2,4-8x per year,other,sports,regularly,transit,employee,business,italy,jazz,other,1,male,coffee,basketball,2,0,electronic,30
+659,VIE,business,0,4-8x per year,berliner,music,once,more,businessman,family,austria,jazz,other,more,male,wine,hockey,1,1,paper,51
+660,VAA,business,4,4-8x per year,broadsheet,music,once,transit,student,other,germany,jazz,soup,0,male,coffee,basketball,1,0,paper,59
+661,VAA,business,1,4-8x per year,berliner,music,moreInYear,fewDays,other,other,finland,other,soup,1,female,other,hockey,1,1,electronic,33
+662,VAA,economy,1,4-8x per year,other,documentaries,moreInYear,transit,employee,business,czech republic,classical,dessert,1,female,soda,hockey,1,0,other,45
+663,BTS,business,2,4-8x per year,other,movies,once,transit,student,other,france,classical,vegetarian,4,female,spirit,tennis,0,1,electronic,34
+664,BTS,business,1,4-8x per year,broadsheet,documentaries,moreInYear,more,employee,other,france,classical,fruit,3,male,other,football,1,1,other,72
+665,BTS,economy,2,1-3x per year,tabloid,music,moreInYear,transit,jobless,tourism,france,classical,soup,1,male,beer,hockey,0,0,via travel agency,72
+666,KSC,business,1,1-3x per year,tabloid,music,moreInYear,fewDays,businessman,business,france,classical,other,2,male,other,other,3,1,other,20
+667,VAA,business,2,more often,tabloid,sports,moreInYear,transit,businessman,study,france,classical,other,3,female,wine,hockey,0,0,via travel agency,20
+668,FRA,first,2,1-3x per year,tabloid,sports,regularly,more,employee,study,france,jazz,other,2,male,coffee,football,2,1,via travel agency,20
+669,VAA,economy,more,1-3x per year,berliner,sports,once,fewDays,jobless,study,france,disco,fruit,more,female,other,football,1,0,paper,20
+670,ARN,first,4,4-8x per year,berliner,sports,once,fewDays,other,study,france,other,fruit,4,female,soda,other,2,0,via travel agency,20
+671,FRA,economy,4,4-8x per year,berliner,games,once,fewDays,jobless,study,germany,disco,fruit,3,male,spirit,golf,3,0,electronic,72
+672,BFG,economy,1,1-3x per year,berliner,sports,moreInYear,fewDays,jobless,study,czech republic,disco,fruit,more,male,other,football,2,1,electronic,54
+673,BRS,economy,1,1-3x per year,other,games,moreInYear,fewDays,pensioner,study,uk,disco,fruit,2,female,beer,hockey,1,1,electronic,25
+674,VAA,first,more,4-8x per year,tabloid,music,moreInYear,fewDays,employee,study,czech republic,disco,fruit,more,male,other,golf,1,1,electronic,26
+675,VAA,first,4,more often,other,music,regularly,fewDays,student,study,czech republic,disco,fruit,1,male,tea,tennis,1,0,electronic,62
+676,VAA,first,0,more often,berliner,sports,regularly,fewDays,student,other,czech republic,disco,vegetarian,4,female,water,basketball,0,0,electronic,34
+677,VAA,first,0,more often,berliner,sports,regularly,fewDays,other,family,czech republic,disco,sandwich,4,male,other,basketball,0,1,electronic,69
+678,VIE,first,0,more often,berliner,TV series,moreInYear,fewDays,other,family,czech republic,disco,fruit,1,female,spirit,tennis,2,1,electronic,37
+679,VIE,first,1,more often,tabloid,sports,once,week,student,family,czech republic,other,other,3,male,other,other,1,1,electronic,26
+680,BFG,business,1,4-8x per year,broadsheet,TV series,moreInYear,transit,businessman,family,czech republic,disco,dessert,1,male,tea,tennis,3,1,other,49
+681,FRA,business,more,more often,berliner,music,once,week,businessman,business,czech republic,jazz,fruit,1,male,tea,other,1,1,paper,32
+682,ARN,business,2,4-8x per year,broadsheet,music,regularly,2weeks,businessman,business,france,disco,sandwich,0,male,beer,hockey,2,0,other,30
+683,BRS,business,more,more often,broadsheet,documentaries,regularly,fewDays,student,business,uk,disco,dessert,more,female,wine,tennis,1,0,paper,31
+684,BTS,business,3,1-3x per year,tabloid,sports,regularly,more,student,study,czech republic,disco,other,2,male,tea,basketball,2,1,via travel agency,36
+685,ARN,first,more,1-3x per year,tabloid,games,once,fewDays,other,study,france,disco,dessert,3,male,coffee,tennis,1,0,paper,19
+686,FRA,business,2,4-8x per year,berliner,sports,regularly,more,employee,study,germany,disco,fruit,1,male,soda,other,2,0,other,74
+687,LHR,business,2,4-8x per year,tabloid,movies,moreInYear,week,student,study,other,other,sandwich,more,male,soda,tennis,0,1,electronic,27
+688,VAA,economy,0,more often,berliner,games,regularly,more,pensioner,family,other,disco,sandwich,2,male,spirit,tennis,1,0,electronic,45
+689,VAA,economy,2,4-8x per year,other,sports,regularly,2weeks,jobless,family,germany,jazz,sandwich,0,male,wine,golf,2,1,via travel agency,75
+690,VAA,first,0,4-8x per year,tabloid,sports,regularly,more,pensioner,family,austria,classical,sandwich,0,male,beer,other,2,0,other,56
+691,VAA,business,more,1-3x per year,broadsheet,music,regularly,transit,businessman,family,finland,rock,vegetarian,more,male,other,tennis,1,1,paper,40
+692,BRS,economy,4,1-3x per year,tabloid,music,regularly,week,jobless,study,uk,rock,sandwich,1,male,wine,golf,2,1,electronic,47
+693,BRS,economy,more,more often,broadsheet,sports,moreInYear,week,jobless,study,uk,classical,vegetarian,1,female,tea,hockey,1,0,via travel agency,53
+694,ARN,business,1,1-3x per year,tabloid,documentaries,once,transit,pensioner,tourism,sweden,disco,soup,0,female,soda,tennis,1,1,via travel agency,53
+695,LCY,economy,0,more often,other,documentaries,moreInYear,transit,businessman,tourism,poland,metal,dessert,more,male,wine,tennis,1,0,via travel agency,40
+696,HEL,first,1,4-8x per year,broadsheet,documentaries,regularly,week,student,tourism,italy,metal,other,0,male,coffee,football,1,0,via travel agency,30
+697,VIE,business,1,4-8x per year,other,TV series,once,transit,businessman,tourism,czech republic,disco,fruit,more,male,other,hockey,3,0,via travel agency,23
+698,ARN,business,more,1-3x per year,other,movies,moreInYear,week,businessman,tourism,france,disco,fruit,0,female,soda,golf,1,1,via travel agency,50
+699,ARN,first,1,4-8x per year,other,TV series,once,more,businessman,tourism,slovakia,classical,fruit,1,female,spirit,golf,1,0,via travel agency,52
+700,VAA,first,3,4-8x per year,berliner,documentaries,regularly,more,businessman,tourism,czech republic,classical,fruit,4,female,other,hockey,1,1,other,47
+701,ARN,business,3,4-8x per year,berliner,movies,moreInYear,more,businessman,family,sweden,classical,fruit,3,female,beer,football,2,1,paper,34
+702,VAA,economy,more,more often,tabloid,sports,once,more,businessman,other,finland,classical,vegetarian,2,male,other,basketball,3,1,electronic,27
+703,BFG,first,more,1-3x per year,tabloid,music,once,more,businessman,study,other,classical,vegetarian,4,female,tea,golf,1,0,electronic,61
+704,BFG,first,3,4-8x per year,other,sports,regularly,more,businessman,business,poland,disco,dessert,3,male,water,football,2,0,electronic,21
+705,BFG,business,4,more often,berliner,documentaries,moreInYear,more,pensioner,other,sweden,disco,vegetarian,3,female,other,tennis,2,1,electronic,72
+706,BFG,first,1,1-3x per year,other,games,regularly,week,pensioner,business,czech republic,disco,sandwich,3,female,spirit,other,1,1,electronic,33
+707,BFG,economy,4,more often,other,TV series,regularly,week,businessman,other,czech republic,other,dessert,3,male,other,golf,0,0,via travel agency,67
+708,BFG,first,2,more often,berliner,music,moreInYear,2weeks,employee,study,czech republic,disco,dessert,2,male,tea,basketball,2,0,via travel agency,39
+709,BFG,economy,4,1-3x per year,berliner,music,regularly,more,businessman,tourism,slovakia,jazz,sandwich,1,male,tea,hockey,0,1,via travel agency,30
+710,BFG,economy,more,4-8x per year,other,games,regularly,week,businessman,business,slovakia,disco,soup,more,male,beer,hockey,0,1,via travel agency,66
+711,ARN,first,3,more often,berliner,TV series,once,2weeks,businessman,family,slovakia,disco,dessert,4,male,wine,hockey,2,0,via travel agency,53
+712,LCY,economy,2,4-8x per year,tabloid,TV series,once,more,businessman,other,poland,disco,soup,0,male,tea,tennis,1,0,via travel agency,59
+713,FRA,first,2,4-8x per year,broadsheet,music,regularly,fewDays,businessman,business,germany,jazz,other,2,male,coffee,golf,1,1,electronic,59
+714,VIE,first,3,more often,berliner,music,regularly,week,businessman,business,austria,jazz,soup,3,female,soda,tennis,2,0,other,60
+715,BRS,economy,2,1-3x per year,berliner,games,moreInYear,more,businessman,business,uk,jazz,soup,2,female,soda,other,0,0,electronic,71
+716,BFG,economy,1,more often,broadsheet,music,regularly,week,employee,business,czech republic,classical,soup,more,male,spirit,golf,1,1,other,71
+717,KSC,economy,2,more often,broadsheet,music,once,transit,jobless,business,slovakia,other,soup,0,male,wine,other,1,1,other,71
+718,BTS,economy,4,1-3x per year,broadsheet,TV series,regularly,more,jobless,business,czech republic,jazz,soup,3,male,beer,hockey,2,1,other,71
+719,BTS,economy,4,more often,broadsheet,games,moreInYear,transit,jobless,family,czech republic,jazz,soup,2,male,beer,basketball,3,0,paper,71
+720,BRS,economy,more,1-3x per year,broadsheet,documentaries,moreInYear,fewDays,jobless,tourism,uk,jazz,fruit,3,female,tea,hockey,3,0,paper,71
+721,VAA,first,2,1-3x per year,broadsheet,sports,moreInYear,week,other,tourism,finland,jazz,sandwich,0,female,wine,hockey,1,0,via travel agency,71
+722,VAA,first,2,1-3x per year,broadsheet,music,once,week,employee,tourism,czech republic,jazz,sandwich,4,female,tea,basketball,1,1,via travel agency,71
+723,VAA,economy,2,4-8x per year,broadsheet,games,moreInYear,week,pensioner,tourism,finland,jazz,dessert,3,male,water,tennis,1,0,via travel agency,65
+724,ARN,economy,2,4-8x per year,broadsheet,movies,once,week,jobless,tourism,sweden,jazz,other,1,male,water,hockey,3,0,via travel agency,53
+725,VAA,economy,2,4-8x per year,berliner,games,once,more,other,tourism,czech republic,jazz,fruit,2,male,spirit,tennis,1,0,via travel agency,47
+726,BRS,first,2,more often,broadsheet,documentaries,regularly,transit,employee,tourism,uk,jazz,soup,4,male,coffee,other,1,0,via travel agency,38
+727,ARN,economy,2,4-8x per year,berliner,movies,regularly,2weeks,student,business,sweden,classical,soup,1,female,spirit,football,2,0,via travel agency,42
+728,FRA,first,2,4-8x per year,tabloid,movies,regularly,transit,pensioner,business,poland,classical,fruit,3,male,other,tennis,1,0,via travel agency,44
+729,CGN,business,0,1-3x per year,broadsheet,music,regularly,2weeks,businessman,tourism,poland,classical,fruit,more,female,water,tennis,1,1,via travel agency,43
+730,LHR,economy,2,4-8x per year,other,music,moreInYear,transit,jobless,study,poland,jazz,fruit,0,male,water,golf,2,0,via travel agency,40
+731,ARN,business,2,more often,broadsheet,TV series,moreInYear,fewDays,student,tourism,poland,jazz,other,3,female,wine,basketball,0,0,electronic,40
+732,FRA,economy,more,more often,broadsheet,music,regularly,more,other,tourism,poland,jazz,soup,more,male,beer,golf,0,0,electronic,55
+733,FRA,business,0,more often,berliner,movies,once,week,student,study,slovakia,jazz,soup,4,male,beer,tennis,3,0,electronic,68
+734,FRA,business,3,1-3x per year,tabloid,movies,regularly,more,employee,study,germany,jazz,dessert,2,female,beer,football,2,1,electronic,28
+735,VIE,economy,1,more often,other,games,once,week,businessman,tourism,other,jazz,sandwich,1,male,wine,other,1,0,paper,37
+736,VIE,economy,more,1-3x per year,other,sports,regularly,2weeks,jobless,business,austria,jazz,fruit,4,female,soda,basketball,0,0,paper,37
+737,VAA,first,2,1-3x per year,other,music,moreInYear,fewDays,student,tourism,czech republic,jazz,other,0,male,water,golf,0,1,paper,37
+738,VIE,economy,2,1-3x per year,berliner,documentaries,moreInYear,more,businessman,tourism,czech republic,jazz,other,4,male,soda,tennis,2,1,other,37
+739,LCY,economy,2,1-3x per year,berliner,sports,regularly,fewDays,jobless,other,poland,disco,dessert,0,female,spirit,hockey,0,0,electronic,37
+740,ARN,business,1,4-8x per year,berliner,music,moreInYear,more,student,business,france,classical,fruit,2,female,other,golf,1,1,via travel agency,69
+741,LHR,first,1,1-3x per year,other,TV series,regularly,week,businessman,business,other,jazz,sandwich,4,male,tea,tennis,1,0,electronic,69
+742,BFG,economy,more,1-3x per year,broadsheet,documentaries,moreInYear,more,jobless,study,czech republic,jazz,fruit,1,female,tea,basketball,2,0,electronic,69
+743,CGN,economy,2,1-3x per year,other,TV series,moreInYear,2weeks,other,other,czech republic,jazz,fruit,more,female,other,golf,2,0,electronic,40
+744,ARN,first,more,4-8x per year,berliner,documentaries,once,more,employee,other,poland,jazz,other,4,female,soda,other,1,1,electronic,52
+745,ARN,economy,3,1-3x per year,tabloid,sports,once,transit,pensioner,business,finland,jazz,dessert,4,male,coffee,football,0,0,other,37
+746,BFG,first,more,more often,tabloid,games,once,week,pensioner,business,czech republic,jazz,soup,4,male,spirit,hockey,2,0,electronic,58
+747,KSC,first,2,1-3x per year,broadsheet,TV series,once,week,student,business,slovakia,disco,fruit,more,male,water,tennis,0,0,via travel agency,19
+748,VAA,business,2,1-3x per year,broadsheet,documentaries,regularly,fewDays,pensioner,business,austria,jazz,fruit,3,male,tea,other,1,1,via travel agency,47
+749,VAA,economy,0,1-3x per year,broadsheet,sports,moreInYear,transit,jobless,business,czech republic,disco,fruit,1,female,tea,hockey,2,1,via travel agency,47
+750,VAA,economy,2,1-3x per year,other,sports,moreInYear,transit,jobless,business,poland,jazz,dessert,0,female,coffee,hockey,1,0,via travel agency,47
+751,VAA,economy,0,more often,tabloid,sports,regularly,week,other,business,czech republic,jazz,soup,1,female,beer,hockey,2,0,via travel agency,47
+752,VAA,economy,more,more often,tabloid,sports,regularly,2weeks,employee,business,italy,jazz,soup,2,male,wine,basketball,0,1,via travel agency,47
+753,VAA,economy,4,more often,tabloid,sports,once,week,businessman,business,france,jazz,soup,1,female,beer,hockey,0,1,via travel agency,47
+754,CGN,economy,more,1-3x per year,tabloid,TV series,regularly,2weeks,businessman,other,czech republic,other,soup,3,female,water,golf,2,0,via travel agency,47
+755,ARN,economy,1,4-8x per year,berliner,games,once,2weeks,jobless,study,slovakia,classical,dessert,0,female,beer,tennis,1,1,via travel agency,26
+756,VAA,first,0,4-8x per year,tabloid,games,regularly,2weeks,student,business,czech republic,other,dessert,1,female,beer,tennis,1,1,via travel agency,27
+757,FRA,first,3,more often,tabloid,movies,regularly,2weeks,student,family,germany,metal,dessert,3,male,tea,golf,2,1,other,45
+758,ARN,economy,4,1-3x per year,tabloid,music,regularly,transit,pensioner,study,france,disco,dessert,0,female,beer,hockey,0,0,other,75
+759,LHR,economy,2,1-3x per year,broadsheet,games,regularly,2weeks,pensioner,study,italy,disco,dessert,0,male,beer,basketball,1,0,paper,19
+760,LHR,first,1,4-8x per year,other,sports,regularly,more,other,study,italy,disco,dessert,0,female,beer,golf,1,0,electronic,19
+761,HEL,first,0,1-3x per year,berliner,sports,once,more,student,study,czech republic,disco,dessert,0,male,beer,tennis,2,0,other,19
+762,ARN,economy,3,more often,other,sports,regularly,more,jobless,study,czech republic,disco,dessert,0,female,beer,other,1,1,electronic,19
+763,BTS,economy,4,4-8x per year,berliner,TV series,moreInYear,week,student,study,czech republic,disco,soup,0,female,beer,other,1,0,via travel agency,20
+764,KSC,first,3,1-3x per year,other,movies,moreInYear,2weeks,other,study,czech republic,disco,soup,0,male,beer,football,0,0,via travel agency,20
+765,ARN,economy,more,4-8x per year,berliner,sports,once,more,pensioner,study,france,disco,fruit,0,female,other,golf,3,0,via travel agency,20
+766,FRA,economy,1,4-8x per year,other,movies,regularly,transit,jobless,other,germany,disco,dessert,0,male,beer,basketball,2,0,via travel agency,20
+767,HEL,economy,0,more often,broadsheet,sports,once,2weeks,other,other,italy,disco,other,0,female,coffee,golf,2,1,via travel agency,20
+768,KSC,economy,1,4-8x per year,other,movies,moreInYear,fewDays,employee,family,slovakia,disco,fruit,0,female,wine,other,1,1,paper,20
+769,VAA,first,4,more often,other,sports,once,more,student,business,czech republic,disco,other,0,male,wine,tennis,0,0,via travel agency,20
+770,VIE,economy,3,4-8x per year,other,documentaries,once,2weeks,jobless,study,czech republic,disco,fruit,0,male,tea,hockey,1,0,via travel agency,20
+771,VAA,business,more,4-8x per year,tabloid,music,once,fewDays,other,study,poland,disco,fruit,0,female,water,football,1,1,via travel agency,20
+772,ARN,economy,1,1-3x per year,other,sports,moreInYear,week,jobless,tourism,czech republic,other,dessert,4,male,tea,hockey,1,0,via travel agency,35
+773,ARN,business,more,4-8x per year,broadsheet,games,once,2weeks,pensioner,other,czech republic,disco,dessert,3,male,water,football,0,1,via travel agency,55
+774,VAA,economy,more,1-3x per year,other,music,moreInYear,fewDays,businessman,other,slovakia,jazz,dessert,3,male,wine,other,1,0,via travel agency,74
+775,VAA,economy,3,1-3x per year,tabloid,sports,once,week,businessman,tourism,czech republic,disco,dessert,more,female,beer,other,0,0,via travel agency,72
+776,VAA,economy,4,4-8x per year,broadsheet,games,regularly,week,pensioner,tourism,czech republic,disco,other,4,male,wine,basketball,0,1,via travel agency,45
+777,VAA,economy,0,more often,berliner,sports,once,transit,pensioner,tourism,czech republic,disco,dessert,more,male,water,hockey,2,0,via travel agency,59
+778,VAA,economy,2,4-8x per year,tabloid,documentaries,regularly,2weeks,employee,family,italy,disco,fruit,more,male,coffee,tennis,0,0,via travel agency,59
+779,VAA,economy,3,4-8x per year,berliner,documentaries,once,more,employee,family,italy,disco,fruit,3,male,beer,other,1,1,via travel agency,59
+780,FRA,economy,4,1-3x per year,broadsheet,documentaries,regularly,2weeks,jobless,family,italy,classical,other,1,female,beer,hockey,2,1,paper,59
+781,FRA,first,more,more often,tabloid,documentaries,moreInYear,fewDays,businessman,family,italy,classical,sandwich,3,male,coffee,basketball,1,1,other,71
+782,LCY,economy,3,more often,other,documentaries,regularly,fewDays,student,family,germany,classical,soup,4,male,other,tennis,1,1,paper,71
+783,LCY,business,1,more often,broadsheet,documentaries,moreInYear,fewDays,employee,family,austria,classical,dessert,0,female,beer,basketball,0,1,other,71
+784,LCY,first,2,more often,other,games,regularly,fewDays,businessman,study,other,classical,dessert,1,female,beer,football,0,1,electronic,71
+785,KSC,economy,0,more often,berliner,TV series,once,fewDays,jobless,other,slovakia,classical,dessert,1,female,soda,tennis,0,1,electronic,71
+786,ARN,first,3,more often,tabloid,sports,moreInYear,fewDays,businessman,study,france,classical,dessert,0,female,wine,hockey,0,0,electronic,58
+787,ARN,first,2,more often,other,music,moreInYear,fewDays,student,other,sweden,classical,dessert,2,male,soda,hockey,1,1,other,58
+788,VIE,business,3,more often,other,sports,regularly,transit,pensioner,study,czech republic,disco,dessert,more,male,other,golf,2,1,electronic,64
+789,FRA,economy,2,more often,tabloid,games,regularly,transit,jobless,family,germany,disco,dessert,more,female,wine,other,2,0,via travel agency,61
+790,KSC,economy,4,4-8x per year,broadsheet,documentaries,regularly,transit,jobless,other,slovakia,disco,dessert,2,female,other,football,1,1,paper,33
+791,BTS,economy,more,more often,tabloid,games,once,transit,student,study,czech republic,disco,dessert,more,male,water,hockey,0,0,electronic,26
+792,BFG,business,1,4-8x per year,tabloid,sports,moreInYear,transit,businessman,other,czech republic,disco,sandwich,3,male,coffee,hockey,1,0,electronic,74
+793,VIE,economy,3,more often,other,music,once,transit,other,family,czech republic,classical,dessert,0,female,water,basketball,1,1,electronic,43
+794,HEL,business,0,1-3x per year,broadsheet,sports,once,transit,pensioner,family,italy,other,dessert,more,female,other,football,1,0,electronic,68
+795,VAA,economy,2,more often,broadsheet,sports,regularly,transit,student,tourism,finland,disco,other,0,male,soda,football,1,0,electronic,48
+796,FRA,business,1,4-8x per year,tabloid,music,regularly,2weeks,student,family,germany,classical,dessert,3,male,water,other,3,1,electronic,32
+797,LHR,first,more,more often,other,games,moreInYear,transit,pensioner,study,other,metal,dessert,1,male,water,other,2,0,electronic,69
+798,VIE,economy,3,1-3x per year,berliner,movies,moreInYear,fewDays,pensioner,tourism,czech republic,disco,dessert,2,male,water,tennis,1,0,electronic,42
+799,LHR,economy,3,1-3x per year,berliner,music,regularly,more,employee,family,other,jazz,dessert,3,male,coffee,golf,2,1,electronic,59
+800,LCY,economy,0,4-8x per year,tabloid,music,moreInYear,more,other,study,poland,jazz,dessert,more,male,tea,football,0,0,electronic,18
+801,BRS,business,1,more often,other,TV series,moreInYear,more,other,family,uk,jazz,dessert,1,female,other,hockey,1,1,electronic,71
+814,ARN,first,3,more often,broadsheet,games,once,2weeks,student,tourism,slovakia,pop,soup,2,female,wine,golf,1,0,via travel agency,31
+815,BFG,economy,3,more often,berliner,TV series,moreInYear,week,student,study,czech republic,metal,soup,2,female,beer,hockey,2,1,via travel agency,27
+816,ARN,economy,more,4-8x per year,berliner,documentaries,regularly,2weeks,jobless,study,slovakia,jazz,soup,more,female,soda,other,2,1,via travel agency,75
+817,BRS,business,4,more often,broadsheet,documentaries,once,transit,pensioner,study,uk,pop,sandwich,4,male,wine,football,1,0,electronic,68
+818,BTS,first,0,more often,other,movies,regularly,week,businessman,study,czech republic,disco,sandwich,more,female,soda,basketball,1,0,electronic,18
+819,BFG,business,more,1-3x per year,broadsheet,TV series,regularly,2weeks,student,study,czech republic,other,sandwich,4,male,wine,basketball,2,0,electronic,74
+820,BFG,first,3,more often,other,TV series,regularly,2weeks,pensioner,study,czech republic,jazz,fruit,more,male,soda,other,1,0,electronic,74
+821,LHR,business,3,4-8x per year,other,sports,once,more,employee,business,other,metal,dessert,2,male,soda,tennis,1,1,electronic,74
+822,KSC,economy,4,more often,other,sports,regularly,fewDays,employee,business,slovakia,pop,soup,1,male,beer,golf,1,1,electronic,74
+823,BTS,economy,1,4-8x per year,berliner,documentaries,moreInYear,week,pensioner,business,czech republic,metal,other,0,male,soda,hockey,0,0,paper,74
+824,VIE,economy,4,1-3x per year,tabloid,documentaries,once,transit,pensioner,business,czech republic,metal,soup,1,male,other,football,2,1,paper,74
+825,FRA,economy,0,more often,broadsheet,games,once,more,jobless,business,germany,classical,soup,4,female,beer,tennis,0,1,via travel agency,74
+838,VAA,economy,3,1-3x per year,berliner,documentaries,moreInYear,more,employee,other,czech republic,disco,other,2,male,tea,football,2,1,electronic,29
+839,BTS,economy,1,more often,berliner,movies,moreInYear,more,employee,tourism,germany,disco,other,0,male,coffee,tennis,2,1,electronic,46
+840,VIE,business,0,more often,berliner,movies,once,2weeks,other,family,uk,disco,other,0,male,water,football,1,1,electronic,29
+841,BRS,first,3,1-3x per year,tabloid,TV series,once,transit,student,study,czech republic,rock,other,0,female,coffee,tennis,1,0,via travel agency,26
+842,ARN,economy,0,more often,broadsheet,sports,once,week,jobless,other,czech republic,jazz,other,more,female,other,hockey,2,1,via travel agency,26
+843,BFG,first,more,more often,tabloid,games,once,fewDays,employee,business,czech republic,jazz,other,1,female,other,golf,1,0,electronic,26
+844,BFG,business,3,4-8x per year,tabloid,music,moreInYear,transit,pensioner,other,czech republic,jazz,sandwich,more,male,water,hockey,1,1,electronic,26
+845,BFG,economy,4,4-8x per year,other,sports,once,more,other,study,czech republic,jazz,soup,4,male,beer,other,0,1,via travel agency,26
+846,KSC,first,more,1-3x per year,tabloid,TV series,moreInYear,transit,student,other,czech republic,jazz,sandwich,4,male,other,hockey,2,1,via travel agency,26
+847,LCY,first,more,4-8x per year,other,movies,moreInYear,transit,businessman,study,czech republic,jazz,other,1,female,wine,other,0,0,paper,26
+848,BTS,economy,3,1-3x per year,tabloid,games,moreInYear,transit,other,tourism,czech republic,jazz,soup,4,male,coffee,golf,1,0,other,65
+849,VIE,business,1,4-8x per year,broadsheet,music,regularly,transit,other,tourism,austria,disco,other,0,male,soda,golf,3,1,via travel agency,65
+863,LHR,economy,4,more often,berliner,games,regularly,week,pensioner,tourism,czech republic,other,fruit,more,male,beer,football,1,1,other,33
+864,VIE,economy,more,4-8x per year,tabloid,documentaries,regularly,more,jobless,business,austria,other,soup,3,female,wine,football,1,1,paper,62
+865,CGN,economy,3,4-8x per year,broadsheet,games,moreInYear,week,jobless,business,czech republic,other,fruit,1,female,other,basketball,1,1,electronic,35
+866,VAA,economy,2,more often,berliner,sports,once,week,employee,study,finland,other,vegetarian,3,male,wine,basketball,1,0,via travel agency,56
+867,BFG,economy,1,1-3x per year,broadsheet,games,moreInYear,2weeks,employee,other,czech republic,other,other,4,male,water,other,1,1,other,32
+868,VAA,economy,1,1-3x per year,broadsheet,documentaries,regularly,more,jobless,family,czech republic,other,soup,0,male,wine,basketball,0,1,via travel agency,67
+869,VAA,economy,4,more often,broadsheet,sports,moreInYear,more,jobless,family,finland,other,soup,1,female,beer,hockey,1,0,electronic,61
+870,CGN,first,more,4-8x per year,other,music,regularly,2weeks,pensioner,family,czech republic,other,soup,2,female,coffee,other,2,1,paper,69
+871,BFG,economy,4,4-8x per year,broadsheet,movies,moreInYear,transit,businessman,family,czech republic,metal,soup,4,male,other,other,1,1,via travel agency,69
+872,BFG,economy,1,more often,berliner,TV series,regularly,2weeks,pensioner,tourism,sweden,classical,soup,1,female,beer,football,0,0,electronic,58
+873,BFG,first,more,more often,berliner,documentaries,regularly,transit,businessman,study,czech republic,rock,soup,3,male,soda,hockey,2,0,via travel agency,75
+874,BFG,business,2,1-3x per year,berliner,movies,regularly,fewDays,pensioner,study,uk,disco,fruit,more,female,beer,basketball,1,0,paper,21
+887,VAA,business,4,more often,other,sports,once,2weeks,businessman,business,czech republic,other,soup,4,female,water,basketball,0,1,electronic,45
+888,BFG,first,0,4-8x per year,other,music,once,more,student,tourism,czech republic,other,sandwich,2,male,spirit,golf,2,1,electronic,75
+889,ARN,first,more,4-8x per year,broadsheet,documentaries,moreInYear,more,businessman,tourism,france,other,sandwich,0,female,wine,tennis,2,1,electronic,57
+890,FRA,business,4,more often,tabloid,movies,once,more,businessman,tourism,germany,other,vegetarian,0,female,beer,basketball,0,1,paper,31
+891,BRS,economy,1,4-8x per year,tabloid,sports,regularly,more,jobless,tourism,uk,other,dessert,3,female,other,golf,3,1,via travel agency,62
+892,HEL,first,4,more often,tabloid,sports,once,more,employee,tourism,italy,classical,fruit,0,female,coffee,tennis,1,0,other,46
+893,VAA,first,1,more often,tabloid,sports,moreInYear,more,businessman,tourism,finland,other,vegetarian,0,female,beer,hockey,2,1,via travel agency,21
+894,BFG,economy,0,1-3x per year,berliner,sports,moreInYear,more,businessman,study,czech republic,metal,soup,0,female,beer,football,1,0,electronic,28
+895,BTS,economy,2,more often,berliner,music,once,more,employee,family,czech republic,disco,vegetarian,0,female,water,tennis,2,1,electronic,33
+896,ARN,business,0,more often,berliner,sports,regularly,more,employee,other,france,pop,sandwich,0,female,tea,other,1,0,other,63
+897,CGN,economy,more,more often,berliner,TV series,moreInYear,fewDays,employee,tourism,czech republic,jazz,sandwich,1,female,beer,golf,1,1,via travel agency,65
+898,HEL,economy,0,1-3x per year,other,sports,moreInYear,fewDays,jobless,tourism,czech republic,jazz,sandwich,1,female,tea,tennis,1,1,paper,45
+911,ARN,economy,2,1-3x per year,berliner,movies,once,2weeks,jobless,tourism,slovakia,jazz,fruit,3,male,other,basketball,1,0,via travel agency,51
+912,HEL,first,2,1-3x per year,tabloid,sports,moreInYear,transit,student,tourism,italy,classical,fruit,more,male,other,tennis,2,0,via travel agency,68
+913,FRA,economy,3,1-3x per year,berliner,games,once,transit,jobless,tourism,germany,rock,fruit,3,male,beer,other,1,0,paper,60
+914,VIE,economy,4,4-8x per year,other,documentaries,once,transit,businessman,tourism,czech republic,rock,sandwich,0,male,water,other,2,1,other,33
+915,CGN,economy,4,more often,tabloid,music,once,transit,student,tourism,czech republic,classical,soup,0,male,tea,basketball,1,1,other,33
+916,VAA,economy,more,1-3x per year,broadsheet,music,once,transit,pensioner,tourism,czech republic,disco,sandwich,0,male,other,other,1,0,electronic,73
+917,HEL,first,more,1-3x per year,tabloid,sports,moreInYear,transit,other,family,italy,metal,soup,0,male,wine,tennis,1,0,via travel agency,68
+918,ARN,economy,1,more often,broadsheet,movies,regularly,2weeks,student,family,slovakia,metal,other,0,male,other,football,0,1,via travel agency,35
+919,ARN,first,4,1-3x per year,tabloid,movies,moreInYear,more,student,study,slovakia,rock,other,0,male,other,other,2,0,via travel agency,23
+920,LCY,economy,0,4-8x per year,other,TV series,once,transit,pensioner,business,poland,metal,other,3,female,spirit,tennis,1,0,electronic,20
+921,BFG,economy,3,4-8x per year,other,sports,once,more,jobless,tourism,czech republic,disco,other,3,female,beer,football,2,0,electronic,20
+922,KSC,business,more,4-8x per year,berliner,movies,regularly,transit,student,business,slovakia,classical,other,more,male,soda,other,1,1,electronic,20
+935,VIE,economy,4,more often,broadsheet,TV series,once,2weeks,jobless,other,poland,other,soup,1,female,tea,tennis,1,0,paper,34
+936,ARN,business,3,4-8x per year,berliner,sports,once,fewDays,pensioner,other,slovakia,pop,soup,0,female,tea,basketball,2,1,via travel agency,61
+937,ARN,first,3,4-8x per year,berliner,sports,moreInYear,transit,student,other,france,jazz,soup,0,female,beer,other,1,0,paper,36
+938,VIE,business,2,4-8x per year,tabloid,movies,once,fewDays,other,other,austria,rock,other,0,female,other,basketball,1,0,via travel agency,72
+939,ARN,economy,3,1-3x per year,berliner,sports,regularly,transit,jobless,family,sweden,metal,other,0,female,water,football,2,1,via travel agency,39
+940,LCY,economy,4,4-8x per year,tabloid,documentaries,once,week,jobless,study,poland,disco,other,0,female,coffee,basketball,2,1,other,28
+941,BTS,first,0,4-8x per year,tabloid,movies,moreInYear,week,other,study,czech republic,pop,other,0,male,coffee,football,1,0,other,24
+942,HEL,economy,1,more often,broadsheet,documentaries,moreInYear,fewDays,pensioner,study,italy,classical,other,0,female,tea,basketball,1,1,other,24
+943,BRS,first,4,1-3x per year,tabloid,documentaries,regularly,more,other,study,uk,metal,other,0,male,coffee,tennis,1,0,via travel agency,24
+944,BFG,economy,2,1-3x per year,berliner,movies,moreInYear,transit,jobless,other,czech republic,disco,other,3,male,beer,football,2,0,paper,24
+945,VIE,first,3,4-8x per year,berliner,sports,moreInYear,fewDays,businessman,family,austria,classical,other,3,female,spirit,tennis,2,0,other,24
+946,VIE,business,3,4-8x per year,other,TV series,once,2weeks,employee,family,austria,classical,sandwich,4,male,beer,golf,1,1,via travel agency,24
+947,FRA,economy,0,4-8x per year,other,sports,once,fewDays,jobless,business,germany,metal,sandwich,3,female,beer,other,1,0,via travel agency,23
+960,CGN,first,more,1-3x per year,broadsheet,games,regularly,transit,other,other,italy,classical,dessert,3,female,beer,football,1,1,electronic,39
+961,ARN,business,0,more often,tabloid,games,moreInYear,transit,other,tourism,italy,classical,soup,3,female,other,other,3,1,via travel agency,52
+962,VAA,first,3,4-8x per year,tabloid,sports,regularly,transit,pensioner,family,italy,classical,sandwich,4,male,beer,basketball,2,0,other,43
+963,CGN,first,3,4-8x per year,other,music,once,week,businessman,family,italy,classical,soup,3,male,water,golf,1,0,electronic,37
+964,BFG,economy,more,more often,tabloid,games,regularly,transit,student,other,czech republic,classical,soup,0,female,beer,basketball,2,1,electronic,73
+965,ARN,first,3,more often,broadsheet,sports,once,more,businessman,tourism,sweden,classical,other,1,male,tea,basketball,0,0,electronic,45
+966,VAA,economy,0,4-8x per year,tabloid,sports,regularly,transit,pensioner,other,finland,jazz,fruit,0,female,other,hockey,1,1,electronic,72
+967,LCY,economy,2,1-3x per year,other,sports,moreInYear,week,employee,tourism,poland,jazz,sandwich,3,male,water,tennis,1,0,electronic,64
+968,BTS,economy,more,4-8x per year,berliner,TV series,once,fewDays,employee,tourism,czech republic,jazz,fruit,4,male,other,basketball,1,1,electronic,67
+969,LHR,economy,4,more often,berliner,movies,once,week,student,tourism,other,metal,other,3,male,beer,other,1,0,paper,64
+970,VAA,economy,4,more often,broadsheet,sports,moreInYear,more,student,other,finland,jazz,fruit,4,male,beer,tennis,2,0,other,20
+971,VIE,economy,1,1-3x per year,berliner,movies,moreInYear,2weeks,pensioner,study,austria,jazz,other,3,male,soda,hockey,2,0,other,20
+972,FRA,business,1,more often,other,movies,moreInYear,fewDays,pensioner,study,germany,jazz,soup,4,male,wine,other,2,0,electronic,49
+985,VIE,economy,3,4-8x per year,berliner,documentaries,once,week,jobless,business,france,classical,dessert,0,male,coffee,other,1,0,paper,35
+986,VIE,economy,2,more often,berliner,documentaries,once,2weeks,jobless,other,france,classical,soup,0,male,tea,golf,1,1,electronic,35
+987,FRA,economy,3,more often,tabloid,documentaries,regularly,week,businessman,business,france,classical,fruit,3,male,beer,tennis,1,0,electronic,74
+988,LCY,economy,more,more often,tabloid,documentaries,moreInYear,fewDays,jobless,tourism,france,classical,fruit,0,male,wine,other,0,1,electronic,32
+989,ARN,economy,0,4-8x per year,other,games,once,more,businessman,business,france,classical,fruit,0,male,water,football,2,0,electronic,55
+990,VAA,first,3,4-8x per year,berliner,sports,moreInYear,week,businessman,study,czech republic,classical,dessert,0,male,beer,tennis,1,1,electronic,33
+991,KSC,first,1,more often,other,music,regularly,fewDays,businessman,business,czech republic,jazz,soup,0,male,water,other,2,0,electronic,64
+992,CGN,economy,4,4-8x per year,other,sports,once,more,employee,business,czech republic,jazz,soup,0,female,tea,hockey,1,1,electronic,29
+993,VIE,economy,1,4-8x per year,berliner,documentaries,moreInYear,more,student,study,czech republic,jazz,other,0,female,coffee,football,2,0,electronic,29
+994,LHR,economy,2,more often,berliner,documentaries,moreInYear,fewDays,businessman,study,czech republic,jazz,other,0,female,other,other,4,0,other,29
+995,VAA,economy,1,more often,other,sports,regularly,2weeks,jobless,study,czech republic,disco,other,0,male,beer,golf,1,0,via travel agency,29
+996,BTS,economy,4,1-3x per year,berliner,games,once,fewDays,businessman,family,czech republic,disco,other,0,female,coffee,golf,1,1,electronic,29
+850,VIE,economy,more,1-3x per year,tabloid,documentaries,once,transit,student,tourism,austria,disco,fruit,4,female,beer,other,1,0,via travel agency,65
+851,VAA,first,2,1-3x per year,tabloid,sports,regularly,transit,employee,family,finland,disco,fruit,0,male,soda,other,0,1,electronic,65
+852,CGN,business,4,1-3x per year,berliner,music,regularly,fewDays,employee,tourism,czech republic,disco,fruit,4,male,spirit,golf,1,0,electronic,65
+853,BRS,economy,4,4-8x per year,other,games,regularly,2weeks,jobless,tourism,uk,disco,fruit,2,female,spirit,tennis,1,1,other,65
+854,VIE,economy,4,1-3x per year,broadsheet,games,once,fewDays,employee,tourism,slovakia,disco,fruit,0,female,other,other,1,0,other,65
+855,BTS,first,0,1-3x per year,broadsheet,sports,moreInYear,fewDays,employee,tourism,czech republic,disco,dessert,more,male,beer,tennis,0,0,via travel agency,31
+856,KSC,first,4,more often,tabloid,games,once,fewDays,pensioner,tourism,slovakia,metal,soup,1,female,spirit,tennis,1,0,electronic,43
+857,ARN,economy,more,1-3x per year,other,games,once,more,student,tourism,france,other,soup,3,male,coffee,tennis,2,1,other,43
+858,BFG,economy,3,4-8x per year,other,music,moreInYear,transit,jobless,tourism,czech republic,jazz,soup,3,male,beer,tennis,1,0,via travel agency,62
+859,BTS,first,2,more often,berliner,movies,once,2weeks,other,tourism,czech republic,jazz,soup,3,male,other,basketball,2,1,electronic,34
+860,ARN,economy,4,more often,other,TV series,regularly,transit,employee,study,slovakia,disco,soup,more,male,soda,golf,0,1,via travel agency,43
+861,LHR,business,1,more often,other,sports,regularly,2weeks,student,family,uk,other,soup,4,male,soda,football,1,0,electronic,52
+862,LHR,first,more,4-8x per year,broadsheet,games,moreInYear,2weeks,businessman,family,czech republic,other,soup,more,male,beer,basketball,1,0,paper,62
+875,KSC,economy,3,more often,berliner,games,moreInYear,more,student,business,finland,metal,soup,0,male,wine,golf,0,0,paper,45
+876,KSC,economy,3,4-8x per year,broadsheet,movies,once,transit,jobless,tourism,poland,classical,soup,0,male,wine,tennis,3,1,other,43
+877,KSC,first,0,more often,other,sports,moreInYear,fewDays,other,business,austria,jazz,other,1,female,coffee,tennis,1,1,via travel agency,63
+878,KSC,business,more,4-8x per year,other,TV series,moreInYear,2weeks,pensioner,business,other,classical,sandwich,4,female,beer,basketball,2,1,via travel agency,19
+879,KSC,first,1,1-3x per year,berliner,sports,moreInYear,2weeks,other,tourism,austria,other,sandwich,3,female,soda,football,1,0,other,23
+880,KSC,business,more,1-3x per year,berliner,TV series,once,week,pensioner,tourism,slovakia,pop,sandwich,2,male,other,basketball,0,1,via travel agency,45
+881,KSC,first,2,4-8x per year,berliner,games,regularly,2weeks,employee,business,czech republic,other,soup,4,male,coffee,golf,1,1,electronic,31
+882,ARN,economy,0,more often,berliner,games,regularly,more,student,family,sweden,other,soup,3,male,wine,basketball,0,0,electronic,31
+883,FRA,economy,3,more often,other,documentaries,once,week,jobless,family,germany,other,soup,3,female,beer,other,2,0,electronic,35
+884,VAA,business,4,more often,berliner,sports,regularly,fewDays,pensioner,family,finland,other,soup,3,female,water,hockey,2,1,electronic,43
+885,VIE,economy,more,4-8x per year,broadsheet,sports,moreInYear,transit,pensioner,family,austria,other,soup,3,female,coffee,golf,0,1,electronic,25
+886,KSC,business,1,1-3x per year,berliner,TV series,regularly,more,employee,family,slovakia,other,soup,2,female,tea,hockey,1,1,electronic,70
+899,VIE,economy,4,1-3x per year,tabloid,music,once,more,student,family,czech republic,disco,sandwich,0,male,beer,hockey,1,1,via travel agency,60
+900,VAA,business,3,4-8x per year,other,sports,regularly,transit,student,family,czech republic,other,sandwich,4,female,water,hockey,1,0,electronic,59
+901,KSC,economy,3,1-3x per year,berliner,games,once,2weeks,employee,business,czech republic,disco,sandwich,2,male,other,golf,2,1,other,32
+902,CGN,first,0,4-8x per year,berliner,games,regularly,transit,pensioner,family,czech republic,disco,sandwich,4,male,wine,tennis,1,0,electronic,62
+903,BTS,economy,0,4-8x per year,berliner,movies,once,transit,businessman,family,czech republic,disco,sandwich,3,male,beer,tennis,1,0,other,62
+904,KSC,business,more,1-3x per year,tabloid,sports,once,week,pensioner,tourism,france,disco,sandwich,more,female,spirit,hockey,1,1,electronic,55
+905,FRA,economy,more,4-8x per year,broadsheet,TV series,regularly,transit,businessman,study,france,disco,fruit,2,female,beer,hockey,1,0,electronic,19
+906,VIE,economy,4,1-3x per year,berliner,games,regularly,more,employee,study,france,disco,fruit,more,male,soda,tennis,1,1,electronic,43
+907,ARN,business,3,more often,broadsheet,games,once,week,pensioner,business,france,disco,fruit,1,female,coffee,basketball,0,1,via travel agency,32
+908,LCY,business,0,1-3x per year,broadsheet,documentaries,once,2weeks,businessman,business,france,disco,fruit,4,male,water,tennis,1,0,other,26
+909,LCY,economy,4,more often,tabloid,music,regularly,fewDays,employee,tourism,france,other,fruit,more,male,water,basketball,1,1,via travel agency,39
+910,CGN,first,1,1-3x per year,tabloid,TV series,moreInYear,transit,businessman,tourism,france,disco,fruit,3,male,soda,tennis,1,1,via travel agency,63
+923,CGN,first,2,4-8x per year,berliner,music,moreInYear,week,pensioner,family,czech republic,other,other,3,female,beer,hockey,2,0,electronic,20
+924,VIE,economy,more,more often,tabloid,documentaries,regularly,week,businessman,study,czech republic,disco,other,0,male,wine,golf,4,1,paper,20
+925,ARN,economy,more,4-8x per year,other,sports,regularly,week,student,tourism,slovakia,classical,other,1,male,other,hockey,1,1,paper,52
+926,ARN,economy,2,more often,other,sports,regularly,week,businessman,business,sweden,metal,other,2,male,beer,football,1,1,electronic,60
+927,VAA,economy,4,4-8x per year,broadsheet,sports,once,fewDays,jobless,business,other,disco,soup,0,female,wine,tennis,1,0,other,48
+928,VAA,economy,3,4-8x per year,tabloid,music,regularly,week,pensioner,business,czech republic,jazz,fruit,0,male,wine,football,2,0,paper,63
+929,BTS,business,more,1-3x per year,berliner,games,regularly,2weeks,employee,business,czech republic,jazz,sandwich,3,male,spirit,basketball,1,0,electronic,19
+930,ARN,business,3,1-3x per year,berliner,games,once,2weeks,businessman,other,slovakia,jazz,fruit,2,female,coffee,tennis,1,0,via travel agency,53
+931,ARN,economy,more,4-8x per year,other,music,once,2weeks,student,other,poland,jazz,other,1,male,spirit,tennis,1,1,via travel agency,62
+932,VAA,business,2,4-8x per year,other,sports,regularly,week,employee,other,finland,jazz,vegetarian,1,male,wine,tennis,1,0,via travel agency,50
+933,BTS,business,2,more often,tabloid,TV series,moreInYear,fewDays,other,other,czech republic,jazz,soup,4,female,water,golf,1,0,via travel agency,53
+934,VIE,first,1,more often,berliner,TV series,once,week,student,other,other,classical,soup,2,male,water,golf,0,0,electronic,54
+948,BFG,business,4,4-8x per year,other,documentaries,moreInYear,fewDays,employee,family,czech republic,metal,sandwich,2,male,beer,golf,0,1,electronic,32
+949,VIE,economy,more,1-3x per year,other,games,moreInYear,more,businessman,family,czech republic,metal,soup,4,male,other,football,0,1,other,53
+950,VIE,first,2,4-8x per year,other,music,once,more,student,family,slovakia,metal,dessert,4,female,soda,football,0,0,via travel agency,52
+951,BRS,economy,1,4-8x per year,berliner,games,regularly,week,student,tourism,slovakia,metal,fruit,3,male,other,football,0,0,paper,41
+952,CGN,business,more,more often,other,TV series,regularly,transit,businessman,tourism,slovakia,metal,sandwich,2,female,beer,tennis,1,1,other,61
+953,ARN,business,2,4-8x per year,broadsheet,documentaries,regularly,transit,other,business,slovakia,metal,sandwich,0,male,other,tennis,2,0,paper,64
+954,CGN,first,more,1-3x per year,other,movies,moreInYear,transit,pensioner,business,italy,metal,sandwich,2,male,soda,tennis,2,0,paper,37
+955,VIE,economy,1,1-3x per year,berliner,documentaries,moreInYear,transit,student,business,czech republic,metal,sandwich,4,male,coffee,golf,1,1,electronic,43
+956,LCY,economy,2,more often,broadsheet,TV series,moreInYear,transit,jobless,business,czech republic,classical,sandwich,0,male,beer,tennis,0,1,electronic,34
+957,BRS,economy,0,1-3x per year,other,sports,moreInYear,transit,jobless,business,czech republic,classical,sandwich,1,female,soda,football,1,0,electronic,50
+958,CGN,first,0,4-8x per year,broadsheet,documentaries,once,transit,pensioner,business,czech republic,classical,sandwich,more,female,spirit,hockey,1,1,electronic,65
+959,LHR,business,1,4-8x per year,tabloid,TV series,moreInYear,transit,employee,business,czech republic,classical,sandwich,3,female,wine,other,1,0,via travel agency,28
+973,ARN,economy,0,more often,broadsheet,movies,regularly,fewDays,employee,study,slovakia,jazz,soup,3,female,soda,basketball,1,0,other,65
+974,HEL,economy,0,1-3x per year,berliner,sports,regularly,fewDays,jobless,tourism,italy,jazz,dessert,0,male,other,basketball,1,0,paper,59
+975,LCY,business,2,4-8x per year,broadsheet,documentaries,once,transit,businessman,other,poland,jazz,sandwich,0,male,wine,football,2,0,via travel agency,50
+976,BFG,first,0,4-8x per year,tabloid,music,moreInYear,fewDays,businessman,other,czech republic,rock,fruit,1,male,other,tennis,2,1,electronic,33
+977,BTS,business,more,1-3x per year,tabloid,sports,regularly,fewDays,businessman,business,czech republic,classical,other,4,male,water,basketball,2,1,electronic,31
+978,ARN,first,1,1-3x per year,broadsheet,games,moreInYear,week,employee,tourism,sweden,pop,other,more,male,coffee,hockey,2,0,via travel agency,53
+979,KSC,business,3,1-3x per year,tabloid,music,once,fewDays,student,study,slovakia,disco,dessert,0,male,water,basketball,1,0,other,73
+980,LHR,economy,3,4-8x per year,other,sports,moreInYear,fewDays,jobless,study,other,metal,fruit,more,female,other,hockey,2,0,paper,27
+981,VIE,economy,4,4-8x per year,broadsheet,games,once,transit,pensioner,family,austria,other,sandwich,0,male,soda,hockey,2,0,other,45
+982,VAA,economy,more,4-8x per year,other,sports,once,more,jobless,family,czech republic,jazz,fruit,2,male,water,tennis,1,1,electronic,35
+983,KSC,first,2,4-8x per year,other,documentaries,moreInYear,week,businessman,family,slovakia,pop,fruit,4,male,water,football,1,0,via travel agency,35
+984,ARN,first,1,4-8x per year,other,documentaries,moreInYear,fewDays,businessman,tourism,sweden,metal,other,0,male,water,hockey,2,1,paper,35
+997,ARN,economy,more,1-3x per year,tabloid,documentaries,once,fewDays,employee,tourism,sweden,disco,other,1,female,tea,tennis,1,1,other,29
+998,BTS,economy,0,1-3x per year,broadsheet,documentaries,once,2weeks,jobless,business,czech republic,disco,other,4,female,water,basketball,2,1,via travel agency,29
+999,BRS,first,1,4-8x per year,berliner,movies,once,fewDays,student,other,uk,disco,other,more,female,water,tennis,1,0,via travel agency,29
+1000,LCY,business,4,1-3x per year,berliner,music,moreInYear,week,employee,other,poland,disco,other,1,female,other,football,0,0,via travel agency,29
